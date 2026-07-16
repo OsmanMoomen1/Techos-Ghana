@@ -22,7 +22,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
           <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-brand text-primary-foreground font-display font-bold shadow-elegant">
-            T
+            TG
           </span>
           <span className="font-display text-lg font-bold tracking-tight">
             Techos<span className="text-gradient-brand">Ghana</span>

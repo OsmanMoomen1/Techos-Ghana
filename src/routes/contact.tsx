@@ -93,16 +93,16 @@ function ContactPage() {
             <p className="mt-1 text-sm text-muted-foreground">All fields marked with * are required.</p>
 
             <div className="mt-6 grid gap-5 sm:grid-cols-2">
-              <Field label="Full name *" id="name" error={errors.name}>
+              <Field label="Full name " id="name" error={errors.name}>
                 <Input id="name" value={form.name} onChange={update("name")} aria-invalid={!!errors.name} required />
               </Field>
-              <Field label="Email *" id="email" error={errors.email}>
+              <Field label="Email " id="email" error={errors.email}>
                 <Input id="email" type="email" value={form.email} onChange={update("email")} aria-invalid={!!errors.email} required />
               </Field>
               <Field label="Phone" id="phone" error={errors.phone}>
                 <Input id="phone" type="tel" value={form.phone} onChange={update("phone")} aria-invalid={!!errors.phone} />
               </Field>
-              <Field label="Subject *" id="subject" error={errors.subject}>
+              <Field label="Subject " id="subject" error={errors.subject}>
                 <Input id="subject" value={form.subject} onChange={update("subject")} aria-invalid={!!errors.subject} required />
               </Field>
             </div>
