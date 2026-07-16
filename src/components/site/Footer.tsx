@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toast } from "sonner";
 import { company } from "@/lib/data";
+import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
 
 export function Footer() {
   const [email, setEmail] = useState("");
@@ -24,11 +25,8 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-4">
           <div className="lg:col-span-2">
-            <Link to="/" className="flex items-center gap-2">
-              <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-brand font-display font-bold">
-                TG
-              </span>
-              <span className="font-display text-lg font-bold">Techos Ghana</span>
+            <Link to="/" className="inline-flex items-center rounded-md bg-white p-2" aria-label="Techos Ghana home">
+              <img src={logoAsset.url} alt="Techos Ghana" className="h-10 w-auto" />
             </Link>
             <p className="mt-4 max-w-md text-sm text-white/70">
               {company.tagline} We build software, websites, and digital products that move
