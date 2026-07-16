@@ -19,9 +19,9 @@ export const Route = createFileRoute("/about")({
 });
 
 const values = [
-  { icon: Target, title: "Mission", body: "Equip African businesses with software that competes on the world stage." },
-  { icon: Eye, title: "Vision", body: "A Ghana where every business — large or small — runs on world-class technology." },
-  { icon: Heart, title: "Values", body: "Craft, candour, customer obsession, and continuous learning." },
+  { icon: Target, title: "", body: "\n" },
+  { icon: Eye, title: "\n", body: "To become Ghana's leading technology and digital solutions company, recognized for delivering innovative, reliable, and impactful technology services that transform communities and businesses across Africa and beyond." },
+  { icon: Heart, title: "\n", body: "At Techos Ghana, we are passionate about helping businesses and organizations thrive in the digital age. Through innovation, expertise, and strategic technology solutions, we bridge the gap between ideas and success, enabling our clients to achieve their goals with confidence and efficiency." },
 ];
 
 function AboutPage() {
@@ -30,7 +30,7 @@ function AboutPage() {
       <PageHeader
         eyebrow="About us"
         title="A Ghanaian tech company building for the world."
-        description="We're 35 engineers, designers, and strategists based in Accra. Since 2018 we've shipped products for fintech, government, retail, and education."
+        description="We're 35 engineers, designers, and strategists based in Ghana. Since our establishment we've shipped products for fintech, government, retail, and education."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
@@ -39,17 +39,14 @@ function AboutPage() {
           <div>
             <h2 className="font-display text-3xl font-bold sm:text-4xl">Our story</h2>
             <p className="mt-4 text-muted-foreground">
-              Techos Ghana was founded in 2018 by a small group of Ghanaian engineers who'd worked
-              at global tech companies and wanted to bring that quality home. What started as a
-              three-person studio in East Legon is now a 35-person company shipping products
-              across West Africa.
+              Techos Ghana is a Ghanaian technology and digital solutions company dedicated to helping businesses, churches, startups, and organizations leverage modern technology for growth and efficiency. We specialize in software development, web and mobile applications, digital marketing, IT consulting, and technology training. Our mission is to deliver innovative, reliable, and scalable digital solutions that empower organizations across Ghana and beyond.
             </p>
             <p className="mt-4 text-muted-foreground">
               We believe great software changes lives — and that the next decade of African
-              growth will be built on it. We're proud to be a small part of that story.
+              growth will be built on it. 
             </p>
             <ul className="mt-6 space-y-2 text-sm">
-              {["120+ projects delivered", "Clients in 6 countries", "Engineers across Accra, Kumasi & Tema"].map((f) => (
+              {[].map((f) => (
                 <li key={f} className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-primary" /> {f}</li>
               ))}
             </ul>
