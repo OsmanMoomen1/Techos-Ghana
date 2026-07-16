@@ -5,6 +5,11 @@ import {
   Lightbulb,
   Megaphone,
   GraduationCap,
+  GraduationCap as SchoolIcon,
+  Hotel,
+  Church,
+  BedDouble,
+  Briefcase,
   type LucideIcon,
 } from "lucide-react";
 import portfolio1 from "@/assets/portfolio-1.jpg";
@@ -71,6 +76,46 @@ export const services: Service[] = [
     icon: GraduationCap,
     features: ["Bootcamps", "Corporate training", "Certifications"],
     accent: "red",
+  },
+  {
+    slug: "school-management-system",
+    title: "School Management System",
+    description: "End-to-end platform for admissions, students, staff, fees, results, and parent portals.",
+    icon: SchoolIcon,
+    features: ["Student & staff records", "Fees & results", "Parent portal"],
+    accent: "blue",
+  },
+  {
+    slug: "hotel-management-system",
+    title: "Hotel Management System",
+    description: "Manage rooms, bookings, guests, billing, and housekeeping from one dashboard.",
+    icon: Hotel,
+    features: ["Room booking", "Front desk & billing", "Housekeeping"],
+    accent: "red",
+  },
+  {
+    slug: "church-management-system",
+    title: "Church Management System",
+    description: "Tools for membership, attendance, giving, events, and communications.",
+    icon: Church,
+    features: ["Members & groups", "Giving & pledges", "Events & SMS"],
+    accent: "blue",
+  },
+  {
+    slug: "hostel-management-system",
+    title: "Hostel Management System",
+    description: "Streamline room allocation, residents, payments, and visitor tracking for hostels.",
+    icon: BedDouble,
+    features: ["Room allocation", "Payments", "Visitor logs"],
+    accent: "red",
+  },
+  {
+    slug: "business-management-system",
+    title: "Business Management System",
+    description: "All-in-one ERP for sales, inventory, invoicing, HR, and reporting.",
+    icon: Briefcase,
+    features: ["Sales & inventory", "Invoicing & HR", "Reports & analytics"],
+    accent: "blue",
   },
 ];
 
