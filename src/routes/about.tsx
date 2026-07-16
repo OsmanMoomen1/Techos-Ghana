@@ -1,27 +1,37 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { CheckCircle2, Target, Eye, Heart } from "lucide-react";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { PageHeader } from "@/components/site/PageHeader";
-import { Button } from "@/components/ui/button";
-import { team } from "@/lib/data";
 import aboutTeam from "@/assets/about-team.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Techos Ghana — Our Story, Mission & Team" },
-      { name: "description", content: "Meet the Techos Ghana team. Eight years building software, web, and mobile products for Ghanaian and African businesses." },
+      { title: "About Techos Ghana — Our Story & Mission" },
+      { name: "description", content: "Techos Ghana: a Ghanaian technology and digital solutions company empowering businesses, churches, and organizations through innovation." },
       { property: "og:title", content: "About Techos Ghana" },
-      { property: "og:description", content: "Our story, mission, and the team behind Techos Ghana." },
+      { property: "og:description", content: "Our story and mission at Techos Ghana." },
     ],
   }),
   component: AboutPage,
 });
 
 const values = [
-  { icon: Target, title: "", body: "\n" },
-  { icon: Eye, title: "\n", body: "To become Ghana's leading technology and digital solutions company, recognized for delivering innovative, reliable, and impactful technology services that transform communities and businesses across Africa and beyond." },
-  { icon: Heart, title: "\n", body: "At Techos Ghana, we are passionate about helping businesses and organizations thrive in the digital age. Through innovation, expertise, and strategic technology solutions, we bridge the gap between ideas and success, enabling our clients to achieve their goals with confidence and efficiency." },
+  {
+    icon: Target,
+    title: "Mission",
+    body: "To empower businesses, organizations, churches, and individuals through innovative technology solutions, digital transformation, and professional IT services that drive growth, efficiency, security, and sustainable development.",
+  },
+  {
+    icon: Eye,
+    title: "Vision",
+    body: "To become Ghana's leading technology and digital solutions company, recognized for delivering innovative, reliable, and impactful technology services that transform communities and businesses across Africa and beyond.",
+  },
+  {
+    icon: Heart,
+    title: "Values",
+    body: "At Techos Ghana, we are passionate about helping businesses and organizations thrive in the digital age. Through innovation, expertise, and strategic technology solutions, we bridge the gap between ideas and success, enabling our clients to achieve their goals with confidence and efficiency.",
+  },
 ];
 
 function AboutPage() {
@@ -73,26 +83,6 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <span className="text-sm font-semibold uppercase tracking-wider text-destructive">Leadership</span>
-          <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">Meet the team</h2>
-        </div>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {team.map((m) => (
-            <div key={m.id} className="rounded-2xl border border-border bg-card p-6 text-center shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
-              <div className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-gradient-brand font-display text-2xl font-bold text-white">
-                {m.initials}
-              </div>
-              <h3 className="mt-4 font-display text-lg font-semibold">{m.name}</h3>
-              <p className="text-sm text-primary">{m.role}</p>
-              <p className="mt-2 text-sm text-muted-foreground">{m.bio}</p>
-            </div>
-          ))}
-        </div>
-
-        
-      </section>
     </SiteLayout>
   );
 }
