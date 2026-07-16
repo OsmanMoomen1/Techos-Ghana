@@ -26,7 +26,7 @@ export function Footer() {
           <div className="lg:col-span-2">
             <Link to="/" className="flex items-center gap-2">
               <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-brand font-display font-bold">
-                T
+                TG
               </span>
               <span className="font-display text-lg font-bold">Techos Ghana</span>
             </Link>
@@ -96,7 +96,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row">
           <p>© {new Date().getFullYear()} Techos Ghana. All rights reserved.</p>
-          <p>Made with care in Accra.</p>
+          <p>Your tech solution end.</p>
         </div>
       </div>
     </footer>

@@ -183,9 +183,9 @@ export const jobs: JobPost[] = [
 export const company = {
   name: "Techos Ghana",
   tagline: "Engineering Ghana's digital future.",
-  phone: "+233 30 123 4567",
-  email: "hello@techosghana.com",
-  address: "12 Independence Avenue, Ridge, Accra, Ghana",
+  phone: "+233 545310595",
+  email: "techosghana@.com",
+  address: "\u00a0Accra, Ghana",
   social: {
     twitter: "https://twitter.com/techosghana",
     linkedin: "https://linkedin.com/company/techosghana",
