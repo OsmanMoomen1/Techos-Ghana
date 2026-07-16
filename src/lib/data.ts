@@ -137,10 +137,10 @@ export interface TeamMember {
 }
 
 export const team: TeamMember[] = [
-  { id: "m1", name: "Nana Adjei", role: "Founder & CEO", initials: "NA", bio: "15 years building software across Africa. Ex-Google engineer." },
-  { id: "m2", name: "Esi Quayson", role: "Head of Engineering", initials: "EQ", bio: "Cloud architect and DevOps lead. AWS Solutions Architect." },
-  { id: "m3", name: "Kojo Asante", role: "Design Director", initials: "KA", bio: "Crafts product experiences that feel effortless." },
-  { id: "m4", name: "Abena Frimpong", role: "Head of Cybersecurity", initials: "AF", bio: "CISSP. Keeps banks, governments, and startups safe." },
+  { id: "m1", name: "\n", role: "\n", initials: "", bio: "\n" },
+  { id: "m2", name: "\n", role: "\n", initials: "", bio: "\n" },
+  { id: "m3", name: "Pearl Abalo Kwadjo Mawunyo", role: "\n", initials: "PAKM", bio: "\n" },
+  { id: "m4", name: "Dadzie Bentil Desmond", role: "\n", initials: "DBD", bio: "\n" },
 ];
 
 export interface BlogPost {
@@ -155,9 +155,9 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
-  { slug: "scaling-fintech-west-africa", title: "Scaling Fintech Across West Africa: 5 Hard Lessons", excerpt: "What we learned shipping a payments platform to 50,000 users in 12 months.", category: "Engineering", author: "Nana Adjei", date: "2026-05-18", readMin: 8, featured: true },
-  { slug: "cloud-migration-zero-downtime", title: "Zero-Downtime Cloud Migration: A Playbook", excerpt: "How we moved a 12-year legacy banking system to AWS without losing a single transaction.", category: "Cloud", author: "Esi Quayson", date: "2026-04-22", readMin: 11 },
-  { slug: "cybersecurity-for-ghanaian-smes", title: "Cybersecurity Essentials for Ghanaian SMEs", excerpt: "Five low-cost steps every small business should take this quarter.", category: "Security", author: "Abena Frimpong", date: "2026-03-30", readMin: 6 },
+  { slug: "scaling-fintech-west-africa", title: "Labito Pest Control Services", excerpt: "\n", category: "FEATURED · ENTOMOLOGY", author: "\n", date: "\n", readMin: 8, featured: true },
+  { slug: "cloud-migration-zero-downtime", title: "\n", excerpt: "\n", category: "\n", author: "\n", date: "2026-04-22", readMin: 11 },
+  { slug: "cybersecurity-for-ghanaian-smes", title: "\n", excerpt: "Zero-Downtime Cloud Migration: A Playbook", category: "\n", author: "\n", date: "2026-03-30", readMin: 6 },
   { slug: "designing-for-low-bandwidth", title: "Designing Apps for Low-Bandwidth Africa", excerpt: "Performance-first design patterns that respect your users' data plans.", category: "Design", author: "Kojo Asante", date: "2026-03-12", readMin: 7 },
   { slug: "training-the-next-1000-devs", title: "Training the Next 1,000 Ghanaian Developers", excerpt: "Inside our bootcamp curriculum and what makes graduates job-ready.", category: "Training", author: "Nana Adjei", date: "2026-02-20", readMin: 5 },
   { slug: "ai-for-african-businesses", title: "Practical AI for African Businesses in 2026", excerpt: "Where AI delivers real ROI today — and where it's still hype.", category: "Strategy", author: "Esi Quayson", date: "2026-01-30", readMin: 9 },
