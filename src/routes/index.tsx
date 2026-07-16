@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
-import { services, testimonials, projects, blogPosts } from "@/lib/data";
+import { services, testimonials, projects } from "@/lib/data";
 import heroBg from "@/assets/hero-bg.jpg";
 import { useEffect, useState } from "react";
 
@@ -26,7 +26,7 @@ function HomePage() {
       <ServicesPreview />
       <PortfolioPreview />
       <TestimonialsSection />
-      <BlogPreview />
+      
       <CTA />
     </SiteLayout>
   );
@@ -198,36 +198,6 @@ function TestimonialsSection() {
   );
 }
 
-function BlogPreview() {
-  const featured = blogPosts.slice(0, 3);
-  return (
-    <section className="bg-secondary/40 py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <span className="text-sm font-semibold uppercase tracking-wider text-primary">From the blog</span>
-            <h2 className="mt-2 text-3xl font-bold sm:text-4xl">Insights & stories</h2>
-          </div>
-          <Button asChild variant="outline"><Link to="/blog">Read the blog <ArrowRight /></Link></Button>
-        </div>
-
-        <div className="mt-12 grid gap-6 lg:grid-cols-3">
-          {featured.map((p) => (
-            <article key={p.slug} className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
-              <span className="self-start rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">{p.category}</span>
-              <h3 className="mt-4 font-display text-xl font-semibold leading-snug">{p.title}</h3>
-              <p className="mt-2 flex-1 text-sm text-muted-foreground">{p.excerpt}</p>
-              <div className="mt-4 flex items-center justify-between text-xs text-muted-foreground">
-                <span>{p.author}</span>
-                <span>{p.readMin} min read</span>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function CTA() {
   return (

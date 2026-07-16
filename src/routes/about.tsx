@@ -91,9 +91,7 @@ function AboutPage() {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <Button asChild variant="hero" size="lg"><Link to="/careers">Join the team</Link></Button>
-        </div>
+        
       </section>
     </SiteLayout>
   );
