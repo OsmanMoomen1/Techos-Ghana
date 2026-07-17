@@ -11,6 +11,7 @@ import {
   BedDouble,
   Briefcase,
   Cpu,
+  Car,
   type LucideIcon,
 } from "lucide-react";
 import portfolio1 from "@/assets/portfolio-1.jpg";
