@@ -100,7 +100,7 @@ function ServicesPreview() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="max-w-2xl">
           <span className="text-sm font-semibold uppercase tracking-wider text-primary">What we do</span>
-          <h2 className="mt-2 text-3xl font-bold sm:text-4xl">Eight services. One technology partner.</h2>
+          <h2 className="mt-2 text-3xl font-bold sm:text-4xl">All-in-one technology partner.</h2>
         </div>
         <Button asChild variant="outline"><Link to="/services">All services <ArrowRight /></Link></Button>
       </div>
