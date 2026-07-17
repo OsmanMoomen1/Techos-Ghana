@@ -29,7 +29,7 @@ function PortfolioPage() {
       <PageHeader
         eyebrow="Portfolio"
         title="Work we're proud of."
-        description="A small sample of recent projects across fintech, retail, government, and education."
+        description="A small sample of recent projects across fintech, retail, education, and technology."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
