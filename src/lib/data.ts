@@ -129,7 +129,7 @@ export const services: Service[] = [
 export interface Project {
   id: string;
   title: string;
-  category: "Web" | "Mobile" | "Cloud" | "Security" | "Marketing" | "Training";
+  category: "Web" | "Mobile" | "Marketing" | "Training";
   description: string;
   image: string;
   client: string;
