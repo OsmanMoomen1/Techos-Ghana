@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
-import { services, testimonials, projects } from "@/lib/data";
+import { services, testimonials } from "@/lib/data";
 import heroBg from "@/assets/hero-bg.jpg";
 import { useEffect, useState } from "react";
 
@@ -24,9 +24,7 @@ function HomePage() {
       <Hero />
       <Stats />
       <ServicesPreview />
-      <PortfolioPreview />
       <TestimonialsSection />
-      
       <CTA />
     </SiteLayout>
   );
@@ -123,37 +121,6 @@ function ServicesPreview() {
             </Link>
           );
         })}
-      </div>
-    </section>
-  );
-}
-
-function PortfolioPreview() {
-  return (
-    <section className="bg-secondary/40 py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <span className="text-sm font-semibold uppercase tracking-wider text-destructive">Featured work</span>
-            <h2 className="mt-2 text-3xl font-bold sm:text-4xl">Selected projects</h2>
-          </div>
-          <Button asChild variant="outline"><Link to="/portfolio">View all <ArrowRight /></Link></Button>
-        </div>
-
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {projects.slice(0, 3).map((p) => (
-            <article key={p.id} className="group overflow-hidden rounded-2xl border border-border bg-card shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
-              <div className="aspect-[4/3] overflow-hidden">
-                <img src={p.image} alt={p.title} loading="lazy" className="h-full w-full object-cover transition-smooth group-hover:scale-105" />
-              </div>
-              <div className="p-6">
-                <span className="text-xs font-semibold uppercase tracking-wider text-primary">{p.category}</span>
-                <h3 className="mt-1 font-display text-lg font-semibold">{p.title}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{p.description}</p>
-              </div>
-            </article>
-          ))}
-        </div>
       </div>
     </section>
   );

@@ -1,26 +1,27 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
+import { CheckCircle2 } from "lucide-react";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { PageHeader } from "@/components/site/PageHeader";
-import { projects, projectCategories } from "@/lib/data";
+import { products, productCategories } from "@/lib/data";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
-      { title: "Portfolio — Our Work | Techos Ghana" },
-      { name: "description", content: "Featured projects from Techos Ghana: fintech apps, e-commerce, marketing dashboards, training programs, and more." },
-      { property: "og:title", content: "Portfolio — Techos Ghana" },
-      { property: "og:description", content: "Selected projects across fintech, retail, education, and technology." },
+      { title: "Portfolio — Products & Solutions | Techos Ghana" },
+      { name: "description", content: "Explore Techos Ghana's products and ready-to-deploy solutions: Techos Food, Techos Ride, School, Hotel, Church, Hostel & Business Management Systems, and IT Equipment." },
+      { property: "og:title", content: "Portfolio — Products & Solutions | Techos Ghana" },
+      { property: "og:description", content: "Ready-to-deploy apps, management systems, and IT hardware built for Ghanaian businesses, schools, churches, and organizations." },
     ],
   }),
   component: PortfolioPage,
 });
 
 function PortfolioPage() {
-  const [filter, setFilter] = useState<(typeof projectCategories)[number]>("All");
+  const [filter, setFilter] = useState<(typeof productCategories)[number]>("All");
   const items = useMemo(
-    () => (filter === "All" ? projects : projects.filter((p) => p.category === filter)),
+    () => (filter === "All" ? products : products.filter((p) => p.category === filter)),
     [filter],
   );
 
@@ -28,13 +29,13 @@ function PortfolioPage() {
     <SiteLayout>
       <PageHeader
         eyebrow="Portfolio"
-        title="Work we're proud of."
-        description="A small sample of recent projects across fintech, retail, education, and technology."
+        title="Products & solutions we build."
+        description="From everyday apps to specialized management systems and IT equipment — explore the products that power Ghanaian businesses, schools, churches, and organizations."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-wrap justify-center gap-2">
-          {projectCategories.map((c) => (
+          {productCategories.map((c) => (
             <button
               key={c}
               onClick={() => setFilter(c)}
@@ -51,21 +52,28 @@ function PortfolioPage() {
         </div>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((p) => (
-            <article key={p.id} className="group overflow-hidden rounded-2xl border border-border bg-card shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
-              <div className="aspect-[4/3] overflow-hidden">
-                <img src={p.image} alt={p.title} loading="lazy" className="h-full w-full object-cover transition-smooth group-hover:scale-105" />
-              </div>
-              <div className="p-6">
-                <div className="flex items-center justify-between text-xs">
+          {items.map((p) => {
+            const Icon = p.icon;
+            return (
+              <article key={p.slug} className="group relative overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
+                <div className={`grid h-12 w-12 place-items-center rounded-xl text-white ${p.accent === "blue" ? "bg-gradient-blue" : "bg-gradient-red"}`}>
+                  <Icon className="h-6 w-6" />
+                </div>
+                <div className="mt-4 flex items-center justify-between text-xs">
                   <span className="font-semibold uppercase tracking-wider text-primary">{p.category}</span>
-                  <span className="text-muted-foreground">{p.client}</span>
                 </div>
                 <h3 className="mt-2 font-display text-lg font-semibold">{p.title}</h3>
                 <p className="mt-1 text-sm text-muted-foreground">{p.description}</p>
-              </div>
-            </article>
-          ))}
+                <ul className="mt-4 space-y-1.5 text-sm">
+                  {p.features.map((f) => (
+                    <li key={f} className="flex items-center gap-2 text-muted-foreground">
+                      <CheckCircle2 className={`h-4 w-4 ${p.accent === "blue" ? "text-primary" : "text-destructive"}`} /> {f}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            );
+          })}
         </div>
       </section>
     </SiteLayout>
