@@ -10,12 +10,11 @@ import {
   Church,
   BedDouble,
   Briefcase,
+  Cpu,
   type LucideIcon,
 } from "lucide-react";
 import portfolio1 from "@/assets/portfolio-1.jpg";
 import portfolio2 from "@/assets/portfolio-2.jpg";
-import portfolio3 from "@/assets/portfolio-3.jpg";
-import portfolio4 from "@/assets/portfolio-4.jpg";
 import portfolio5 from "@/assets/portfolio-5.jpg";
 import portfolio6 from "@/assets/portfolio-6.jpg";
 
@@ -46,11 +45,11 @@ export const services: Service[] = [
     accent: "red",
   },
   {
-    slug: "mobile-app-development",
-    title: "Mobile App Development",
-    description: "Native and cross-platform apps for iOS and Android users in Ghana and beyond.",
+    slug: "techos-food",
+    title: "Techos Food",
+    description: "Mobile food ordering and delivery platform connecting restaurants, vendors, and hungry customers.",
     icon: Smartphone,
-    features: ["iOS & Android", "React Native", "App store launch"],
+    features: ["iOS & Android", "Restaurant portal", "Delivery tracking"],
     accent: "blue",
   },
   {
@@ -117,12 +116,20 @@ export const services: Service[] = [
     features: ["Sales & inventory", "Invoicing & HR", "Reports & analytics"],
     accent: "blue",
   },
+  {
+    slug: "it-equipment",
+    title: "IT Equipment",
+    description: "Laptops, desktops, servers, printers, networking gear, and accessories for homes, schools, and offices.",
+    icon: Cpu,
+    features: ["Sales & supply", "Installation & setup", "Repairs & maintenance"],
+    accent: "red",
+  },
 ];
 
 export interface Project {
   id: string;
   title: string;
-  category: "Web" | "Mobile" | "Cloud" | "Security" | "Marketing" | "Training";
+  category: "Web" | "Mobile" | "Marketing" | "Training";
   description: string;
   image: string;
   client: string;
@@ -131,13 +138,11 @@ export interface Project {
 export const projects: Project[] = [
   { id: "p1", title: "PesaPay Mobile Wallet", category: "Mobile", description: "Fintech app serving 50k+ users across West Africa.", image: portfolio1, client: "PesaPay Ltd" },
   { id: "p2", title: "Kente Boutique Storefront", category: "Web", description: "Headless e-commerce platform with same-day delivery in Accra.", image: portfolio2, client: "Kente Boutique" },
-  { id: "p3", title: "GhanaCloud Migration", category: "Cloud", description: "Migrated 12-year legacy systems to AWS with zero downtime.", image: portfolio3, client: "Ministry of Finance" },
-  { id: "p4", title: "SecureBank Audit", category: "Security", description: "Full penetration test and compliance roadmap for tier-1 bank.", image: portfolio4, client: "SecureBank GH" },
   { id: "p5", title: "Adwoa Analytics Dashboard", category: "Marketing", description: "Real-time marketing intelligence for 30+ Ghanaian SMEs.", image: portfolio5, client: "Adwoa Media" },
   { id: "p6", title: "CodeUp Ghana Bootcamp", category: "Training", description: "Trained 400+ young developers across Accra and Kumasi.", image: portfolio6, client: "CodeUp NGO" },
 ];
 
-export const projectCategories = ["All", "Web", "Mobile", "Cloud", "Security", "Marketing", "Training"] as const;
+export const projectCategories = ["All", "Web", "Mobile", "Marketing", "Training"] as const;
 
 export interface Testimonial {
   id: string;
@@ -151,7 +156,7 @@ export interface Testimonial {
 export const testimonials: Testimonial[] = [
   { id: "t1", name: "Kwame Mensah", role: "CTO", company: "PesaPay Ltd", initials: "KM", quote: "Techos Ghana delivered our fintech app three weeks ahead of schedule. Their engineers think like product owners, not just coders." },
   { id: "t2", name: "Akosua Boateng", role: "Founder", company: "Kente Boutique", initials: "AB", quote: "Our online sales tripled within four months of launching the new storefront. They genuinely understand Ghanaian customers." },
-  { id: "t3", name: "Dr. Yaw Owusu", role: "Director of IT", company: "SecureBank GH", initials: "YO", quote: "The most thorough security audit we've ever received. They found gaps our previous vendor missed for years." },
+  { id: "t3", name: "Dr. Yaw Owusu", role: "Director of IT", company: "SecureBank GH", initials: "YO", quote: "Their IT consulting transformed how we operate. Processes that took days now take hours, and our team is more productive than ever." },
   { id: "t4", name: "Ama Sarpong", role: "Marketing Lead", company: "Adwoa Media", initials: "AS", quote: "From strategy to execution, the team is razor sharp. Our client retention has never been stronger." },
 ];
 

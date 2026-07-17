@@ -10,10 +10,10 @@ import { services } from "@/lib/data";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Software, Web, Mobile, Cloud | Techos Ghana" },
-      { name: "description", content: "Software development, websites, mobile apps, IT consulting, cloud, cybersecurity, digital marketing, and tech training from Accra." },
+      { title: "Services — Software, Web, Mobile & IT Equipment | Techos Ghana" },
+      { name: "description", content: "Software development, websites, mobile apps, IT consulting, digital marketing, tech training, management systems, and IT equipment from Ghana." },
       { property: "og:title", content: "Services — Techos Ghana" },
-      { property: "og:description", content: "Eight services to power your business: from custom software to cybersecurity and tech training." },
+      { property: "og:description", content: "End-to-end technology services to power your business: from custom software to management systems and IT equipment." },
     ],
   }),
   component: ServicesPage,
@@ -37,7 +37,7 @@ function ServicesPage() {
       <PageHeader
         eyebrow="Services"
         title="Everything you need to ship great products."
-        description="One Ghanaian partner for software, web, mobile, cloud, security, marketing, and training. Pick a service or combine them — we'll meet you where you are."
+        description="One Ghanaian partner for software, web, mobile, marketing, training, management systems, and IT equipment. Pick a service or combine them — we'll meet you where you are."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
@@ -49,7 +49,7 @@ function ServicesPage() {
               id="service-search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="Search services (e.g. cloud, mobile, SEO)..."
+              placeholder="Search services (e.g. mobile, SEO, POS)..."
               className="h-12 pl-9"
             />
           </div>

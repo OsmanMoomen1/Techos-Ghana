@@ -9,10 +9,10 @@ import { useEffect, useState } from "react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Techos Ghana — Custom Software, Web & Mobile in Accra" },
-      { name: "description", content: "Techos Ghana is Accra's full-service technology partner: software, websites, mobile apps, cloud, cybersecurity, marketing & training." },
+      { title: "Techos Ghana — Custom Software, Web & Mobile in Ghana" },
+      { name: "description", content: "Techos Ghana is Ghana's full-service technology partner: software, websites, mobile apps, management systems, IT equipment, marketing & training." },
       { property: "og:title", content: "Techos Ghana — Engineering Ghana's digital future" },
-      { property: "og:description", content: "Full-service technology partner: software, web, mobile, cloud, cybersecurity, marketing, training." },
+      { property: "og:description", content: "Full-service technology partner: software, web, mobile, management systems, IT equipment, marketing, training." },
     ],
   }),
   component: HomePage,
@@ -100,7 +100,7 @@ function ServicesPreview() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="max-w-2xl">
           <span className="text-sm font-semibold uppercase tracking-wider text-primary">What we do</span>
-          <h2 className="mt-2 text-3xl font-bold sm:text-4xl">Eight services. One technology partner.</h2>
+          <h2 className="mt-2 text-3xl font-bold sm:text-4xl">All-in-one technology partner.</h2>
         </div>
         <Button asChild variant="outline"><Link to="/services">All services <ArrowRight /></Link></Button>
       </div>
