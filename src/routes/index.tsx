@@ -9,10 +9,10 @@ import { useEffect, useState } from "react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Techos Ghana — Custom Software, Web & Mobile in Accra" },
-      { name: "description", content: "Techos Ghana is Accra's full-service technology partner: software, websites, mobile apps, cloud, cybersecurity, marketing & training." },
+      { title: "Techos Ghana — Custom Software, Web & Mobile in Ghana" },
+      { name: "description", content: "Techos Ghana is Ghana's full-service technology partner: software, websites, mobile apps, management systems, IT equipment, marketing & training." },
       { property: "og:title", content: "Techos Ghana — Engineering Ghana's digital future" },
-      { property: "og:description", content: "Full-service technology partner: software, web, mobile, cloud, cybersecurity, marketing, training." },
+      { property: "og:description", content: "Full-service technology partner: software, web, mobile, management systems, IT equipment, marketing, training." },
     ],
   }),
   component: HomePage,
