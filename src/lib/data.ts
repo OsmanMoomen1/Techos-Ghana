@@ -130,13 +130,11 @@ export interface Project {
 export const projects: Project[] = [
   { id: "p1", title: "PesaPay Mobile Wallet", category: "Mobile", description: "Fintech app serving 50k+ users across West Africa.", image: portfolio1, client: "PesaPay Ltd" },
   { id: "p2", title: "Kente Boutique Storefront", category: "Web", description: "Headless e-commerce platform with same-day delivery in Accra.", image: portfolio2, client: "Kente Boutique" },
-  { id: "p3", title: "GhanaCloud Migration", category: "Cloud", description: "Migrated 12-year legacy systems to AWS with zero downtime.", image: portfolio3, client: "Ministry of Finance" },
-  { id: "p4", title: "SecureBank Audit", category: "Security", description: "Full penetration test and compliance roadmap for tier-1 bank.", image: portfolio4, client: "SecureBank GH" },
   { id: "p5", title: "Adwoa Analytics Dashboard", category: "Marketing", description: "Real-time marketing intelligence for 30+ Ghanaian SMEs.", image: portfolio5, client: "Adwoa Media" },
   { id: "p6", title: "CodeUp Ghana Bootcamp", category: "Training", description: "Trained 400+ young developers across Accra and Kumasi.", image: portfolio6, client: "CodeUp NGO" },
 ];
 
-export const projectCategories = ["All", "Web", "Mobile", "Cloud", "Security", "Marketing", "Training"] as const;
+export const projectCategories = ["All", "Web", "Mobile", "Marketing", "Training"] as const;
 
 export interface Testimonial {
   id: string;
