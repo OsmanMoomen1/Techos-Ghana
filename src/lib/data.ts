@@ -156,7 +156,7 @@ export interface Testimonial {
 export const testimonials: Testimonial[] = [
   { id: "t1", name: "Kwame Mensah", role: "CTO", company: "PesaPay Ltd", initials: "KM", quote: "Techos Ghana delivered our fintech app three weeks ahead of schedule. Their engineers think like product owners, not just coders." },
   { id: "t2", name: "Akosua Boateng", role: "Founder", company: "Kente Boutique", initials: "AB", quote: "Our online sales tripled within four months of launching the new storefront. They genuinely understand Ghanaian customers." },
-  { id: "t3", name: "Dr. Yaw Owusu", role: "Director of IT", company: "SecureBank GH", initials: "YO", quote: "The most thorough security audit we've ever received. They found gaps our previous vendor missed for years." },
+  { id: "t3", name: "Dr. Yaw Owusu", role: "Director of IT", company: "SecureBank GH", initials: "YO", quote: "Their IT consulting transformed how we operate. Processes that took days now take hours, and our team is more productive than ever." },
   { id: "t4", name: "Ama Sarpong", role: "Marketing Lead", company: "Adwoa Media", initials: "AS", quote: "From strategy to execution, the team is razor sharp. Our client retention has never been stronger." },
 ];
 
