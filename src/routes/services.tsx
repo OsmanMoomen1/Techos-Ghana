@@ -10,10 +10,10 @@ import { services } from "@/lib/data";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Software, Web, Mobile, Cloud | Techos Ghana" },
+      { title: "Services — Software, Web, Mobile & IT Equipment | Techos Ghana" },
       { name: "description", content: "Software development, websites, mobile apps, IT consulting, digital marketing, tech training, management systems, and IT equipment from Ghana." },
       { property: "og:title", content: "Services — Techos Ghana" },
-      { property: "og:description", content: "Eight services to power your business: from custom software to cybersecurity and tech training." },
+      { property: "og:description", content: "End-to-end technology services to power your business: from custom software to management systems and IT equipment." },
     ],
   }),
   component: ServicesPage,
