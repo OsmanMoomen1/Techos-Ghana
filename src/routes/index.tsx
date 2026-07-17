@@ -126,38 +126,6 @@ function ServicesPreview() {
   );
 }
 
-function PortfolioPreview() {
-  return (
-    <section className="bg-secondary/40 py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <span className="text-sm font-semibold uppercase tracking-wider text-destructive">Featured products</span>
-            <h2 className="mt-2 text-3xl font-bold sm:text-4xl">Ready-to-deploy solutions.</h2>
-          </div>
-          <Button asChild variant="outline"><Link to="/portfolio">View all <ArrowRight /></Link></Button>
-        </div>
-
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {products.slice(0, 3).map((p) => {
-            const Icon = p.icon;
-            return (
-              <article key={p.slug} className="group relative overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
-                <div className={`grid h-12 w-12 place-items-center rounded-xl text-white ${p.accent === "blue" ? "bg-gradient-blue" : "bg-gradient-red"}`}>
-                  <Icon className="h-6 w-6" />
-                </div>
-                <span className="absolute right-5 top-5 text-xs font-semibold uppercase tracking-wider text-primary">{p.category}</span>
-                <h3 className="mt-5 font-display text-lg font-semibold">{p.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground line-clamp-3">{p.description}</p>
-              </article>
-            );
-          })}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function TestimonialsSection() {
   const [idx, setIdx] = useState(0);
   useEffect(() => {
