@@ -37,7 +37,7 @@ function ServicesPage() {
       <PageHeader
         eyebrow="Services"
         title="Everything you need to ship great products."
-        description="One Ghanaian partner for software, web, mobile, cloud, security, marketing, and training. Pick a service or combine them — we'll meet you where you are."
+        description="One Ghanaian partner for software, web, mobile, marketing, training, management systems, and IT equipment. Pick a service or combine them — we'll meet you where you are."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
