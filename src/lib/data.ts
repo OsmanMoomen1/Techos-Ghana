@@ -46,22 +46,6 @@ export const services: Service[] = [
     accent: "red",
   },
   {
-    slug: "techos-food",
-    title: "Techos Food",
-    description: "A food delivery app that connects hungry customers with their favorite restaurants and vendors across Ghana — order, pay, and track deliveries in real time.",
-    icon: Smartphone,
-    features: ["Browse & order meals", "Secure in-app payments", "Live delivery tracking"],
-    accent: "blue",
-  },
-  {
-    slug: "techos-ride",
-    title: "Techos Ride",
-    description: "A modern ride-hailing app for safe, reliable, and affordable transport across Ghana — book a ride in seconds, track your driver, and pay cashless.",
-    icon: Car,
-    features: ["On-demand ride booking", "Driver & trip tracking", "Cashless payments"],
-    accent: "red",
-  },
-  {
     slug: "it-consulting",
     title: "IT Consulting",
     description: "Strategic technology guidance to align your IT with your business goals.",
@@ -85,6 +69,37 @@ export const services: Service[] = [
     features: ["Bootcamps", "Corporate training", "Certifications"],
     accent: "red",
   },
+];
+
+export interface Product {
+  slug: string;
+  title: string;
+  description: string;
+  icon: LucideIcon;
+  features: string[];
+  accent: "blue" | "red";
+  category: "App" | "Management System" | "Hardware";
+}
+
+export const products: Product[] = [
+  {
+    slug: "techos-food",
+    title: "Techos Food",
+    description: "A food delivery app that connects hungry customers with their favorite restaurants and vendors across Ghana — order, pay, and track deliveries in real time.",
+    icon: Smartphone,
+    features: ["Browse & order meals", "Secure in-app payments", "Live delivery tracking"],
+    accent: "blue",
+    category: "App",
+  },
+  {
+    slug: "techos-ride",
+    title: "Techos Ride",
+    description: "A modern ride-hailing app for safe, reliable, and affordable transport across Ghana — book a ride in seconds, track your driver, and pay cashless.",
+    icon: Car,
+    features: ["On-demand ride booking", "Driver & trip tracking", "Cashless payments"],
+    accent: "red",
+    category: "App",
+  },
   {
     slug: "school-management-system",
     title: "School Management System",
@@ -92,6 +107,7 @@ export const services: Service[] = [
     icon: SchoolIcon,
     features: ["Student & staff records", "Fees & results", "Parent portal"],
     accent: "blue",
+    category: "Management System",
   },
   {
     slug: "hotel-management-system",
@@ -100,6 +116,7 @@ export const services: Service[] = [
     icon: Hotel,
     features: ["Room booking", "Front desk & billing", "Housekeeping"],
     accent: "red",
+    category: "Management System",
   },
   {
     slug: "church-management-system",
@@ -108,6 +125,7 @@ export const services: Service[] = [
     icon: Church,
     features: ["Members & groups", "Giving & pledges", "Events & SMS"],
     accent: "blue",
+    category: "Management System",
   },
   {
     slug: "hostel-management-system",
@@ -116,6 +134,7 @@ export const services: Service[] = [
     icon: BedDouble,
     features: ["Room allocation", "Payments", "Visitor logs"],
     accent: "red",
+    category: "Management System",
   },
   {
     slug: "business-management-system",
@@ -124,6 +143,7 @@ export const services: Service[] = [
     icon: Briefcase,
     features: ["Sales & inventory", "Invoicing & HR", "Reports & analytics"],
     accent: "blue",
+    category: "Management System",
   },
   {
     slug: "it-equipment",
@@ -132,8 +152,11 @@ export const services: Service[] = [
     icon: Cpu,
     features: ["Sales & supply", "Installation & setup", "Repairs & maintenance"],
     accent: "red",
+    category: "Hardware",
   },
 ];
+
+export const productCategories = ["All", "App", "Management System", "Hardware"] as const;
 
 export interface Project {
   id: string;
