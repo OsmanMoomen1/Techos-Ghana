@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
-import { services, testimonials, projects } from "@/lib/data";
+import { services, testimonials, products } from "@/lib/data";
 import heroBg from "@/assets/hero-bg.jpg";
 import { useEffect, useState } from "react";
 
