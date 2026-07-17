@@ -154,24 +154,6 @@ export const products: Product[] = [
 
 export const productCategories = ["All", "App", "Management System", "Hardware"] as const;
 
-export interface Project {
-  id: string;
-  title: string;
-  category: "Web" | "Mobile" | "Marketing" | "Training";
-  description: string;
-  image: string;
-  client: string;
-}
-
-export const projects: Project[] = [
-  { id: "p1", title: "PesaPay Mobile Wallet", category: "Mobile", description: "Fintech app serving 50k+ users across West Africa.", image: portfolio1, client: "PesaPay Ltd" },
-  { id: "p2", title: "Kente Boutique Storefront", category: "Web", description: "Headless e-commerce platform with same-day delivery in Accra.", image: portfolio2, client: "Kente Boutique" },
-  { id: "p5", title: "Adwoa Analytics Dashboard", category: "Marketing", description: "Real-time marketing intelligence for 30+ Ghanaian SMEs.", image: portfolio5, client: "Adwoa Media" },
-  { id: "p6", title: "CodeUp Ghana Bootcamp", category: "Training", description: "Trained 400+ young developers across Accra and Kumasi.", image: portfolio6, client: "CodeUp NGO" },
-];
-
-export const projectCategories = ["All", "Web", "Mobile", "Marketing", "Training"] as const;
-
 export interface Testimonial {
   id: string;
   name: string;
