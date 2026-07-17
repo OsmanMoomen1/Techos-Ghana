@@ -11,6 +11,7 @@ import {
   BedDouble,
   Briefcase,
   Cpu,
+  Car,
   type LucideIcon,
 } from "lucide-react";
 import portfolio1 from "@/assets/portfolio-1.jpg";
@@ -47,10 +48,18 @@ export const services: Service[] = [
   {
     slug: "techos-food",
     title: "Techos Food",
-    description: "Mobile food ordering and delivery platform connecting restaurants, vendors, and hungry customers.",
+    description: "A food delivery app that connects hungry customers with their favorite restaurants and vendors across Ghana — order, pay, and track deliveries in real time.",
     icon: Smartphone,
-    features: ["iOS & Android", "Restaurant portal", "Delivery tracking"],
+    features: ["Browse & order meals", "Secure in-app payments", "Live delivery tracking"],
     accent: "blue",
+  },
+  {
+    slug: "techos-ride",
+    title: "Techos Ride",
+    description: "A modern ride-hailing app for safe, reliable, and affordable transport across Ghana — book a ride in seconds, track your driver, and pay cashless.",
+    icon: Car,
+    features: ["On-demand ride booking", "Driver & trip tracking", "Cashless payments"],
+    accent: "red",
   },
   {
     slug: "it-consulting",
