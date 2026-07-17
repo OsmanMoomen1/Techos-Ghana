@@ -45,11 +45,11 @@ export const services: Service[] = [
     accent: "red",
   },
   {
-    slug: "mobile-app-development",
-    title: "Mobile App Development",
-    description: "Native and cross-platform apps for iOS and Android users in Ghana and beyond.",
+    slug: "techos-food",
+    title: "Techos Food",
+    description: "Mobile food ordering and delivery platform connecting restaurants, vendors, and hungry customers.",
     icon: Smartphone,
-    features: ["iOS & Android", "React Native", "App store launch"],
+    features: ["iOS & Android", "Restaurant portal", "Delivery tracking"],
     accent: "blue",
   },
   {
