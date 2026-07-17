@@ -49,7 +49,7 @@ function ServicesPage() {
               id="service-search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="Search services (e.g. cloud, mobile, SEO)..."
+              placeholder="Search services (e.g. mobile, SEO, POS)..."
               className="h-12 pl-9"
             />
           </div>
