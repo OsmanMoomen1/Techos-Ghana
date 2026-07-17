@@ -11,7 +11,7 @@ export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
       { title: "Services — Software, Web, Mobile, Cloud | Techos Ghana" },
-      { name: "description", content: "Software development, websites, mobile apps, IT consulting, cloud, cybersecurity, digital marketing, and tech training from Accra." },
+      { name: "description", content: "Software development, websites, mobile apps, IT consulting, digital marketing, tech training, management systems, and IT equipment from Ghana." },
       { property: "og:title", content: "Services — Techos Ghana" },
       { property: "og:description", content: "Eight services to power your business: from custom software to cybersecurity and tech training." },
     ],
