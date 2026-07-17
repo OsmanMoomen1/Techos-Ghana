@@ -24,9 +24,7 @@ function HomePage() {
       <Hero />
       <Stats />
       <ServicesPreview />
-      <PortfolioPreview />
       <TestimonialsSection />
-      
       <CTA />
     </SiteLayout>
   );
