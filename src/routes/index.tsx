@@ -73,10 +73,10 @@ function Hero() {
 }
 
 const stats = [
-  { value: "120+", label: "Projects delivered" },
-  { value: "50k+", label: "Users served" },
-  { value: "8", label: "Years in business" },
-  { value: "98%", label: "Client retention" },
+  { value: "35+", label: "Team members" },
+  { value: "6+", label: "Industries served" },
+  { value: "24/7", label: "Support available" },
+  { value: "100%", label: "Local delivery" },
 ];
 
 function Stats() {
