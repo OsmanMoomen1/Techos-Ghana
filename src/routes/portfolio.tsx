@@ -9,9 +9,9 @@ export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
       { title: "Portfolio — Our Work | Techos Ghana" },
-      { name: "description", content: "Featured projects from Techos Ghana: fintech apps, e-commerce, cloud migrations, security audits, and more." },
+      { name: "description", content: "Featured projects from Techos Ghana: fintech apps, e-commerce, marketing dashboards, training programs, and more." },
       { property: "og:title", content: "Portfolio — Techos Ghana" },
-      { property: "og:description", content: "Selected projects across fintech, retail, government, and education." },
+      { property: "og:description", content: "Selected projects across fintech, retail, education, and technology." },
     ],
   }),
   component: PortfolioPage,
