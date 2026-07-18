@@ -40,20 +40,20 @@ function AboutPage() {
       <PageHeader
         eyebrow="About us"
         title="A Ghanaian tech company building for the world."
-        description="We're 35 engineers, designers, and strategists based in Ghana. Since our establishment we've shipped products for fintech, government, retail, and education."
+        description="Get to know Techos Ghana"
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <img src={aboutTeam} alt="The Techos Ghana team at our Accra office" width={1200} height={800} loading="lazy" className="rounded-2xl shadow-elegant" />
           <div>
-            <h2 className="font-display text-3xl font-bold sm:text-4xl">Our story</h2>
+            <h2 className="font-display text-3xl font-bold sm:text-4xl">Why TechosGh</h2>
             <p className="mt-4 text-muted-foreground">
-              Techos Ghana is a Ghanaian technology and digital solutions company dedicated to helping businesses, churches, startups, and organizations leverage modern technology for growth and efficiency. We specialize in software development, web and mobile applications, digital marketing, IT consulting, and technology training. Our mission is to deliver innovative, reliable, and scalable digital solutions that empower organizations across Ghana and beyond.
+              Techos Ghana is a Ghanaian technology and digital solutions company dedicated to helping businesses, churches, startups, and organizations leverage modern technology for growth and efficiency. We specialize in software development, web and mobile applications, digital marketing, IT consulting, and technology training etc. Our mission is to deliver innovative, reliable, and scalable digital solutions that empower organizations across Ghana and beyond.
             </p>
             <p className="mt-4 text-muted-foreground">
-              We believe great software changes lives — and that the next decade of African
-              growth will be built on it. 
+              We believe great software changes lives&nbsp; and that the next decade of African
+              growth will be built on it.
             </p>
             <ul className="mt-6 space-y-2 text-sm">
               {[].map((f) => (
