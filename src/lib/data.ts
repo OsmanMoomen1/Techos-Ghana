@@ -65,6 +65,47 @@ export const services: Service[] = [
     features: ["Bootcamps", "Corporate training", "Certifications"],
     accent: "red",
   },
+  {
+    slug: "school-management-system",
+    title: "School Management System",
+    description: "End-to-end platform for admissions, students, staff, fees, results, and parent portals.",
+    icon: SchoolIcon,
+    features: ["Student & staff records", "Fees & results", "Parent portal"],
+    accent: "blue",
+  },
+  {
+    slug: "hotel-management-system",
+    title: "Hotel Management System",
+    description: "Manage rooms, bookings, guests, billing, and housekeeping from one dashboard.",
+    icon: Hotel,
+    features: ["Room booking", "Front desk & billing", "Housekeeping"],
+    accent: "red",
+  },
+  {
+    slug: "church-management-system",
+    title: "Church Management System",
+    description: "Tools for membership, attendance, giving, events, and communications.",
+    icon: Church,
+    features: ["Members & groups", "Giving & pledges", "Events & SMS"],
+    accent: "blue",
+  },
+  {
+    slug: "hostel-management-system",
+    title: "Hostel Management System",
+    description: "Streamline room allocation, residents, payments, and visitor tracking for hostels.",
+    icon: BedDouble,
+    features: ["Room allocation", "Payments", "Visitor logs"],
+    accent: "red",
+  },
+  {
+    slug: "business-management-system",
+    title: "Business Management System",
+    description: "All-in-one ERP for sales, inventory, invoicing, HR, and reporting.",
+    icon: Briefcase,
+    features: ["Sales & inventory", "Invoicing & HR", "Reports & analytics"],
+    accent: "blue",
+  },
+
 ];
 
 export interface Product {
@@ -97,51 +138,6 @@ export const products: Product[] = [
     category: "App",
   },
   {
-    slug: "school-management-system",
-    title: "School Management System",
-    description: "End-to-end platform for admissions, students, staff, fees, results, and parent portals.",
-    icon: SchoolIcon,
-    features: ["Student & staff records", "Fees & results", "Parent portal"],
-    accent: "blue",
-    category: "Management System",
-  },
-  {
-    slug: "hotel-management-system",
-    title: "Hotel Management System",
-    description: "Manage rooms, bookings, guests, billing, and housekeeping from one dashboard.",
-    icon: Hotel,
-    features: ["Room booking", "Front desk & billing", "Housekeeping"],
-    accent: "red",
-    category: "Management System",
-  },
-  {
-    slug: "church-management-system",
-    title: "Church Management System",
-    description: "Tools for membership, attendance, giving, events, and communications.",
-    icon: Church,
-    features: ["Members & groups", "Giving & pledges", "Events & SMS"],
-    accent: "blue",
-    category: "Management System",
-  },
-  {
-    slug: "hostel-management-system",
-    title: "Hostel Management System",
-    description: "Streamline room allocation, residents, payments, and visitor tracking for hostels.",
-    icon: BedDouble,
-    features: ["Room allocation", "Payments", "Visitor logs"],
-    accent: "red",
-    category: "Management System",
-  },
-  {
-    slug: "business-management-system",
-    title: "Business Management System",
-    description: "All-in-one ERP for sales, inventory, invoicing, HR, and reporting.",
-    icon: Briefcase,
-    features: ["Sales & inventory", "Invoicing & HR", "Reports & analytics"],
-    accent: "blue",
-    category: "Management System",
-  },
-  {
     slug: "it-equipment",
     title: "IT Equipment",
     description: "Laptops, desktops, servers, printers, networking gear, and accessories for homes, schools, and offices.",
@@ -152,7 +148,7 @@ export const products: Product[] = [
   },
 ];
 
-export const productCategories = ["All", "App", "Management System", "Hardware"] as const;
+export const productCategories = ["All", "App", "Hardware"] as const;
 
 export interface Testimonial {
   id: string;
