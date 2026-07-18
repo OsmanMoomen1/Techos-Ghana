@@ -30,7 +30,7 @@ function PortfolioPage() {
       <PageHeader
         eyebrow="Portfolio"
         title="Products & solutions we build."
-        description="From everyday apps to specialized management systems and IT equipment — explore the products that power Ghanaian businesses, schools, churches, and organizations."
+        description="From everyday apps to specialized management systems and IT equipment\u00a0 explore the products that power Ghanaian businesses, schools, churches, and organizations."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
