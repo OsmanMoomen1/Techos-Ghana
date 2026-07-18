@@ -12,6 +12,7 @@ import {
   Briefcase,
   Cpu,
   Car,
+  MessageSquare,
   type LucideIcon,
 } from "lucide-react";
 
@@ -74,11 +75,11 @@ export const services: Service[] = [
     accent: "blue",
   },
   {
-    slug: "hotel-management-system",
-    title: "Hotel Management System",
-    description: "Manage rooms, bookings, guests, billing, and housekeeping from one dashboard.",
-    icon: Hotel,
-    features: ["Room booking", "Front desk & billing", "Housekeeping"],
+    slug: "sms-bulk",
+    title: "SMS Bulk",
+    description: "Send promotional, transactional, and notification messages to thousands instantly.",
+    icon: MessageSquare,
+    features: ["Bulk messaging", "Contact groups", "Delivery reports"],
     accent: "red",
   },
   {
@@ -228,6 +229,6 @@ export const company = {
     twitter: "https://twitter.com/techosghana",
     linkedin: "https://linkedin.com/company/techosghana",
     facebook: "https://facebook.com/techosghana",
-    instagram: "https://instagram.com/techosghana",
+    instagram: "https://www.instagram.com/techos_gh_",
   },
 };
