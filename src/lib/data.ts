@@ -148,7 +148,7 @@ export const products: Product[] = [
   },
 ];
 
-export const productCategories = ["All", "App", "Management System", "Hardware"] as const;
+export const productCategories = ["All", "App", "Hardware"] as const;
 
 export interface Testimonial {
   id: string;
