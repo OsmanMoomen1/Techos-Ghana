@@ -221,7 +221,7 @@ export const company = {
   tagline: "Engineering Ghana's digital future.",
   phone: "+233 507194960",
   email: "techosghana@gmail.com",
-  address: "\u00a0Western North (Sefwi-Bekwai), Ghana",
+  address: "\u00a0Sefwi-Bekwai, Western North, Ghana",
   social: {
     twitter: "https://twitter.com/techosghana",
     linkedin: "https://linkedin.com/company/techosghana",

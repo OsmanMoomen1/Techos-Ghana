@@ -81,7 +81,7 @@ function ContactPage() {
             <div className="overflow-hidden rounded-2xl border border-border shadow-card-soft">
               <iframe
                 title="Techos Ghana office location"
-                src="https://www.google.com/maps?q=Independence+Avenue+Ridge+Accra+Ghana&output=embed"
+                src="https://www.google.com/maps?q=Sefwi-Bekwai+Western+North+Ghana&output=embed"
                 loading="lazy"
                 className="h-72 w-full"
               />
