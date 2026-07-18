@@ -6,7 +6,6 @@ import {
   Megaphone,
   GraduationCap,
   GraduationCap as SchoolIcon,
-  Hotel,
   Church,
   BedDouble,
   Briefcase,
@@ -106,7 +105,14 @@ export const services: Service[] = [
     features: ["Sales & inventory", "Invoicing & HR", "Reports & analytics"],
     accent: "blue",
   },
-
+  {
+    slug: "it-equipment",
+    title: "IT Equipment",
+    description: "Laptops, desktops, servers, printers, networking gear, and accessories for homes, schools, and offices.",
+    icon: Cpu,
+    features: ["Sales & supply", "Installation & setup", "Repairs & maintenance"],
+    accent: "red",
+  },
 ];
 
 export interface Product {
@@ -116,7 +122,7 @@ export interface Product {
   icon: LucideIcon;
   features: string[];
   accent: "blue" | "red";
-  category: "App" | "Management System" | "Hardware";
+  category: "App";
 }
 
 export const products: Product[] = [
@@ -138,18 +144,9 @@ export const products: Product[] = [
     accent: "red",
     category: "App",
   },
-  {
-    slug: "it-equipment",
-    title: "IT Equipment",
-    description: "Laptops, desktops, servers, printers, networking gear, and accessories for homes, schools, and offices.",
-    icon: Cpu,
-    features: ["Sales & supply", "Installation & setup", "Repairs & maintenance"],
-    accent: "red",
-    category: "Hardware",
-  },
 ];
 
-export const productCategories = ["All", "App", "Hardware"] as const;
+export const productCategories = ["All", "App"] as const;
 
 export interface Testimonial {
   id: string;
