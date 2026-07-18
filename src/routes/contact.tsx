@@ -90,7 +90,7 @@ function ContactPage() {
 
           <form onSubmit={onSubmit} noValidate className="rounded-2xl border border-border bg-card p-8 shadow-card-soft">
             <h2 className="font-display text-2xl font-bold">Send us a message</h2>
-            <p className="mt-1 text-sm text-muted-foreground">All fields marked with * are required.</p>
+            <p className="mt-1 text-sm text-muted-foreground">All fields are required.</p>
 
             <div className="mt-6 grid gap-5 sm:grid-cols-2">
               <Field label="Full name " id="name" error={errors.name}>
@@ -108,7 +108,7 @@ function ContactPage() {
             </div>
 
             <div className="mt-5">
-              <Field label="How can we help?\u00a0" id="message" error={errors.message}>
+              <Field label="How can we help?" id="message" error={errors.message}>
                 <Textarea id="message" rows={6} value={form.message} onChange={update("message")} aria-invalid={!!errors.message} required />
               </Field>
             </div>
