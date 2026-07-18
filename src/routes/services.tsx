@@ -36,8 +36,8 @@ function ServicesPage() {
     <SiteLayout>
       <PageHeader
         eyebrow="Services"
-        title="Everything you need to ship great products."
-        description="One Ghanaian partner for software, web, mobile, marketing, training, management systems, and IT equipment. Pick a service or combine them — we'll meet you where you are."
+        title="Turn ideas into products with ease."
+        description="One Ghanaian partner for software, web, mobile, marketing, training, management systems, and IT equipment. Pick a service or combine them\u00a0 we'll meet you where you are."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
