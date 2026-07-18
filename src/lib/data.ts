@@ -12,6 +12,7 @@ import {
   Briefcase,
   Cpu,
   Car,
+  MessageSquare,
   type LucideIcon,
 } from "lucide-react";
 
