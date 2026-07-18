@@ -108,7 +108,7 @@ function ContactPage() {
             </div>
 
             <div className="mt-5">
-              <Field label="How can we help? *" id="message" error={errors.message}>
+              <Field label="How can we help?\u00a0" id="message" error={errors.message}>
                 <Textarea id="message" rows={6} value={form.message} onChange={update("message")} aria-invalid={!!errors.message} required />
               </Field>
             </div>
