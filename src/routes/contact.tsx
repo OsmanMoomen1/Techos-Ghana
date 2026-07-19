@@ -75,13 +75,15 @@ function ContactPage() {
         <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
           <div className="space-y-6">
             <ContactCard icon={MapPin} title="Office" body={company.address} />
+            <ContactCard icon={MapPinned} title="Digital Address" body={company.digitalAddress} />
             <ContactCard icon={Phone} title="Phone" body={company.phone} href={`tel:${company.phone}`} />
+            <ContactCard icon={MessageCircle} title="WhatsApp" body={company.whatsapp} href={company.whatsappLink} />
             <ContactCard icon={Mail} title="Email" body={company.email} href={`mailto:${company.email}`} />
 
             <div className="overflow-hidden rounded-2xl border border-border shadow-card-soft">
               <iframe
                 title="Techos Ghana office location"
-                src="https://www.google.com/maps?q=Sefwi-Bekwai+Western+North+Ghana&output=embed"
+                src={`https://www.google.com/maps?q=${encodeURIComponent(`${company.digitalAddress} Sefwi-Bekwai Ghana`)}&output=embed`}
                 loading="lazy"
                 className="h-72 w-full"
               />
