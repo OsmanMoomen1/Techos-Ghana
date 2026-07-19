@@ -228,7 +228,6 @@ export const company = {
   social: {
     twitter: "https://x.com/techosghana?",
     linkedin: "https://linkedin.com/company/techosghana",
-    facebook: "https://facebook.com/techosghana",
     instagram: "https://www.instagram.com/techos_gh_",
   },
 };
