@@ -29,6 +29,7 @@ export function Navbar() {
             <Link
               key={item.to}
               to={item.to}
+              hash={item.hash}
               className={cn(
                 "rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-smooth hover:text-foreground",
               )}
@@ -38,6 +39,7 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
+
         </nav>
 
         <div className="hidden lg:block">
