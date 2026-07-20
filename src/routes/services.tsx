@@ -40,7 +40,7 @@ function ServicesPage() {
         description="One Ghanaian partner for software, web, mobile, marketing, training, management systems, and IT equipment. Pick a service or combine them\u00a0 we'll meet you where you are."
       />
 
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <section id="services-list" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-lg">
           <label htmlFor="service-search" className="sr-only">Search services</label>
           <div className="relative">

@@ -33,7 +33,7 @@ function PortfolioPage() {
         description="From everyday apps to specialized management systems and IT equipment explore the products that power Ghanaian businesses, schools, churches, and organizations."
       />
 
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <section id="portfolio-list" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-wrap justify-center gap-2">
           {productCategories.map((c) => (
             <button

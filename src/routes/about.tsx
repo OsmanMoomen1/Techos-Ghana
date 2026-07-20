@@ -43,7 +43,7 @@ function AboutPage() {
         description="Get to know Techos Ghana"
       />
 
-      <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <section id="story" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-20 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <img src={aboutTeam} alt="The Techos Ghana team at our Accra office" width={1200} height={800} loading="lazy" className="rounded-2xl shadow-elegant" />
           <div>

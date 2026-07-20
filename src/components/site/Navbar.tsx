@@ -6,12 +6,13 @@ import { cn } from "@/lib/utils";
 import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
 
 const nav = [
-  { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
-  { to: "/services", label: "Services" },
-  { to: "/portfolio", label: "Portfolio" },
-  { to: "/contact", label: "Contact" },
+  { to: "/", label: "Home", hash: undefined },
+  { to: "/about", label: "About", hash: "story" },
+  { to: "/services", label: "Services", hash: "services-list" },
+  { to: "/portfolio", label: "Portfolio", hash: "portfolio-list" },
+  { to: "/contact", label: "Contact", hash: "contact-form" },
 ] as const;
+
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -28,6 +29,7 @@ export function Navbar() {
             <Link
               key={item.to}
               to={item.to}
+              hash={item.hash}
               className={cn(
                 "rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-smooth hover:text-foreground",
               )}
@@ -37,13 +39,15 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
+
         </nav>
 
         <div className="hidden lg:block">
           <Button asChild variant="hero" size="sm">
-            <Link to="/contact">Get a quote</Link>
+            <Link to="/contact" hash="contact-form">Get a quote</Link>
           </Button>
         </div>
+
 
         <button
           aria-label={open ? "Close menu" : "Open menu"}
@@ -61,6 +65,7 @@ export function Navbar() {
               <Link
                 key={item.to}
                 to={item.to}
+                hash={item.hash}
                 onClick={() => setOpen(false)}
                 className="rounded-md px-3 py-2.5 text-base font-medium text-muted-foreground hover:bg-accent hover:text-foreground"
                 activeProps={{ className: "text-primary bg-accent" }}
@@ -70,10 +75,11 @@ export function Navbar() {
               </Link>
             ))}
             <Button asChild variant="hero" className="mt-2 w-full">
-              <Link to="/contact" onClick={() => setOpen(false)}>
+              <Link to="/contact" hash="contact-form" onClick={() => setOpen(false)}>
                 Get a quote
               </Link>
             </Button>
+
           </nav>
         </div>
       )}
