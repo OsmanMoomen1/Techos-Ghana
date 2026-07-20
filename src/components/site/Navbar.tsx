@@ -65,6 +65,7 @@ export function Navbar() {
               <Link
                 key={item.to}
                 to={item.to}
+                hash={item.hash}
                 onClick={() => setOpen(false)}
                 className="rounded-md px-3 py-2.5 text-base font-medium text-muted-foreground hover:bg-accent hover:text-foreground"
                 activeProps={{ className: "text-primary bg-accent" }}
@@ -74,10 +75,11 @@ export function Navbar() {
               </Link>
             ))}
             <Button asChild variant="hero" className="mt-2 w-full">
-              <Link to="/contact" onClick={() => setOpen(false)}>
+              <Link to="/contact" hash="contact-form" onClick={() => setOpen(false)}>
                 Get a quote
               </Link>
             </Button>
+
           </nav>
         </div>
       )}
