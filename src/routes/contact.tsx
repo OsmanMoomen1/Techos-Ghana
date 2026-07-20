@@ -71,7 +71,7 @@ function ContactPage() {
         description="Tell us about your project. We typically reply within one business day."
       />
 
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <section id="contact-form" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
           <div className="space-y-6">
             <ContactCard icon={MapPin} title="Office" body={company.address} />
