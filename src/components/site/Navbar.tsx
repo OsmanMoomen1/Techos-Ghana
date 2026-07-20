@@ -6,12 +6,13 @@ import { cn } from "@/lib/utils";
 import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
 
 const nav = [
-  { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
-  { to: "/services", label: "Services" },
-  { to: "/portfolio", label: "Portfolio" },
-  { to: "/contact", label: "Contact" },
+  { to: "/", label: "Home", hash: undefined },
+  { to: "/about", label: "About", hash: "story" },
+  { to: "/services", label: "Services", hash: "services-list" },
+  { to: "/portfolio", label: "Portfolio", hash: "portfolio-list" },
+  { to: "/contact", label: "Contact", hash: "contact-form" },
 ] as const;
+
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
