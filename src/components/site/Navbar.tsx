@@ -44,9 +44,10 @@ export function Navbar() {
 
         <div className="hidden lg:block">
           <Button asChild variant="hero" size="sm">
-            <Link to="/contact">Get a quote</Link>
+            <Link to="/contact" hash="contact-form">Get a quote</Link>
           </Button>
         </div>
+
 
         <button
           aria-label={open ? "Close menu" : "Open menu"}
