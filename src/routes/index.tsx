@@ -45,10 +45,10 @@ function Hero() {
       <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <div className="max-w-3xl">
           <h1 className="font-display text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Software, websites, and mobile apps built in Ghana.
+            Uplifting Ghana's Digital Future with AI and Software Services.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-white/90">
-            Techos Ghana designs and ships technology for businesses, schools, churches, and organizations across Ghana — from custom software to management systems and IT equipment.
+            Techos Ghana designs and build software, websites, and mobile apps that help businesses move faster, more efficient and reach more customers.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild variant="hero" size="xl">
