@@ -115,7 +115,7 @@ function ContactPage() {
               </Field>
             </div>
 
-            <Button type="submit" variant="hero" size="lg" disabled={submitting} className="mt-6 w-full sm:w-auto">
+            <Button type="submit" variant="red" size="lg" disabled={submitting} className="mt-6 w-full sm:w-auto">
               {submitting ? "Sending..." : <>Send message <Send /></>}
             </Button>
           </form>
