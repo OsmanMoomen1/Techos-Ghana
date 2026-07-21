@@ -3,6 +3,7 @@ import { CheckCircle2, Target, Eye, Heart } from "lucide-react";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { PageHeader } from "@/components/site/PageHeader";
 import aboutTeam from "@/assets/about-team.jpg";
+import aboutBg from "@/assets/about-bg.jpeg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -41,6 +42,7 @@ function AboutPage() {
         eyebrow="About us"
         title="A Ghanaian tech company building for the world."
         description="Get to know Techos Ghana"
+        backgroundImage={aboutBg.url}
       />
 
       <section id="story" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-20 sm:px-6 lg:px-8">
