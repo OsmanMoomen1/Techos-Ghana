@@ -51,7 +51,7 @@ function Hero() {
             Techos Ghana designs and build software, websites, and mobile apps that help businesses move faster, more efficient and reach more customers.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Button asChild variant="hero" size="xl">
+            <Button asChild variant="red" size="xl">
               <Link to="/contact" hash="contact-form">
                 Start your project <ArrowRight />
               </Link>
@@ -96,7 +96,7 @@ function ServicesPreview() {
           <span className="text-sm font-semibold uppercase tracking-wider text-primary">Services</span>
           <h2 className="mt-2 text-3xl font-bold sm:text-4xl">What we do.</h2>
         </div>
-        <Button asChild variant="outline"><Link to="/services">All services <ArrowRight /></Link></Button>
+        <Button asChild variant="red"><Link to="/services">All services <ArrowRight /></Link></Button>
       </div>
 
       <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -176,7 +176,7 @@ function CTA() {
             </p>
           </div>
           <div className="flex flex-col gap-3">
-            <Button asChild variant="hero" size="xl"><Link to="/contact" hash="contact-form">Contact us <ArrowRight /></Link></Button>
+            <Button asChild variant="red" size="xl"><Link to="/contact" hash="contact-form">Contact us <ArrowRight /></Link></Button>
             <Button asChild variant="outline" size="xl"><Link to="/services">Browse services</Link></Button>
           </div>
         </div>

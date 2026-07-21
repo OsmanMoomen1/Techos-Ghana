@@ -91,7 +91,7 @@ function ServicesPage() {
         )}
 
         <div className="mt-16 text-center">
-          <Button asChild variant="hero" size="lg"><Link to="/contact">Discuss your project <ArrowRight /></Link></Button>
+          <Button asChild variant="red" size="lg"><Link to="/contact">Discuss your project <ArrowRight /></Link></Button>
         </div>
       </section>
     </SiteLayout>

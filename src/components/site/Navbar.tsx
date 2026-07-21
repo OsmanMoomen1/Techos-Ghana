@@ -43,7 +43,7 @@ export function Navbar() {
         </nav>
 
         <div className="hidden lg:block">
-          <Button asChild variant="hero" size="sm">
+          <Button asChild variant="red" size="sm">
             <Link to="/contact" hash="contact-form">Get a quote</Link>
           </Button>
         </div>
@@ -74,7 +74,7 @@ export function Navbar() {
                 {item.label}
               </Link>
             ))}
-            <Button asChild variant="hero" className="mt-2 w-full">
+            <Button asChild variant="red" className="mt-2 w-full">
               <Link to="/contact" hash="contact-form" onClick={() => setOpen(false)}>
                 Get a quote
               </Link>
