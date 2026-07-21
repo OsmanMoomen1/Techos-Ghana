@@ -6,6 +6,7 @@ import { PageHeader } from "@/components/site/PageHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { services } from "@/lib/data";
+import servicesBg from "@/assets/services-bg.jpeg.asset.json";
 
 export const Route = createFileRoute("/services")({
   head: () => ({
@@ -38,6 +39,7 @@ function ServicesPage() {
         eyebrow="Services"
         title="Turn ideas into products with ease."
         description="One Ghanaian partner for software, web, mobile, marketing, training, management systems, and IT equipment. Pick a service or combine them\u00a0 we'll meet you where you are."
+        backgroundImage={servicesBg.url}
       />
 
       <section id="services-list" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6 lg:px-8">

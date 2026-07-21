@@ -3,7 +3,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { services, testimonials } from "@/lib/data";
-import heroBg from "@/assets/hero-bg.jpg";
+import homeBg from "@/assets/home-bg.jpeg.asset.json";
 import { useEffect, useState } from "react";
 
 export const Route = createFileRoute("/")({
@@ -34,13 +34,13 @@ function Hero() {
   return (
     <section className="relative isolate overflow-hidden">
       <img
-        src={heroBg}
+        src={homeBg.url}
         alt=""
         width={1920}
         height={1080}
         className="absolute inset-0 -z-10 h-full w-full object-cover"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-hero opacity-95" />
+      <div className="absolute inset-0 -z-10 bg-brand-navy/70" />
 
       <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <div className="max-w-3xl">

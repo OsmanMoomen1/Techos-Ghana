@@ -5,14 +5,28 @@ export function PageHeader({
   title,
   description,
   className,
+  backgroundImage,
 }: {
   eyebrow?: string;
   title: string;
   description?: string;
   className?: string;
+  backgroundImage?: string;
 }) {
   return (
-    <section className={cn("bg-gradient-hero text-white", className)}>
+    <section className={cn("relative isolate overflow-hidden text-white", className)}>
+      {backgroundImage ? (
+        <>
+          <img
+            src={backgroundImage}
+            alt=""
+            className="absolute inset-0 -z-10 h-full w-full object-cover"
+          />
+          <div className="absolute inset-0 -z-10 bg-brand-navy/70" />
+        </>
+      ) : (
+        <div className="absolute inset-0 -z-10 bg-gradient-hero" />
+      )}
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
         {eyebrow && (
           <span className="inline-block border-l-2 border-white/70 pl-3 text-xs font-semibold uppercase tracking-[0.2em]">
