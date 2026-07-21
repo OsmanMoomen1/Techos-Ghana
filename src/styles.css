@@ -44,11 +44,11 @@
   --radius: 0.75rem;
 
   /* Brand */
-  --brand-navy: oklch(0.22 0.09 260);
-  --brand-blue: oklch(0.52 0.22 258);
-  --brand-blue-glow: oklch(0.68 0.18 252);
-  --brand-red: oklch(0.58 0.22 25);
-  --brand-red-glow: oklch(0.7 0.2 22);
+  --brand-navy: oklch(0.28 0.14 250);
+  --brand-blue: oklch(0.48 0.19 250);
+  --brand-blue-glow: oklch(0.58 0.18 248);
+  --brand-red: oklch(0.55 0.22 27);
+  --brand-red-glow: oklch(0.62 0.22 27);
 
   --background: oklch(1 0 0);
   --foreground: oklch(0.18 0.04 260);
@@ -72,7 +72,7 @@
   --ring: var(--brand-blue);
 
   /* Gradients & shadows */
-  --gradient-hero: linear-gradient(135deg, oklch(0.22 0.09 260 / 0.92), oklch(0.18 0.06 260 / 0.88) 50%, oklch(0.35 0.18 25 / 0.85));
+  --gradient-hero: linear-gradient(120deg, var(--brand-blue) 0%, var(--brand-blue) 55%, var(--brand-red) 100%);
   --gradient-brand: linear-gradient(135deg, var(--brand-blue), var(--brand-red));
   --gradient-blue: linear-gradient(135deg, var(--brand-blue), var(--brand-blue-glow));
   --gradient-red: linear-gradient(135deg, var(--brand-red), var(--brand-red-glow));
