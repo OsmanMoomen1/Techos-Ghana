@@ -40,24 +40,23 @@ function Hero() {
         height={1080}
         className="absolute inset-0 -z-10 h-full w-full object-cover"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-hero" />
+      <div className="absolute inset-0 -z-10 bg-gradient-hero opacity-95" />
 
-      <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 lg:py-36">
+      <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <div className="max-w-3xl">
-          <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Engineering Ghana's <span className="text-gradient-brand">digital future.</span>
+          <h1 className="font-display text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Software, websites, and mobile apps built in Ghana.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg text-white/85 sm:text-xl">
-            We design and build software, websites, and mobile apps that help Ghanaian
-            businesses move faster, reach more customers, and ship with confidence.
+          <p className="mt-6 max-w-2xl text-lg text-white/90">
+            Techos Ghana designs and ships technology for businesses, schools, churches, and organizations across Ghana — from custom software to management systems and IT equipment.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild variant="hero" size="xl">
-              <Link to="/contact">
+              <Link to="/contact" hash="contact-form">
                 Start your project <ArrowRight />
               </Link>
             </Button>
-            <Button asChild variant="glass" size="xl">
+            <Button asChild variant="outline" size="xl" className="border-white bg-white text-primary hover:bg-white/90">
               <Link to="/portfolio">See our work</Link>
             </Button>
           </div>
@@ -80,7 +79,7 @@ function Stats() {
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 sm:px-6 lg:grid-cols-4 lg:px-8">
         {stats.map((s) => (
           <div key={s.label} className="text-center">
-            <div className="font-display text-3xl font-bold text-gradient-brand sm:text-4xl">{s.value}</div>
+            <div className="font-display text-3xl font-bold text-primary sm:text-4xl">{s.value}</div>
             <div className="mt-1 text-sm text-muted-foreground">{s.label}</div>
           </div>
         ))}
@@ -94,8 +93,8 @@ function ServicesPreview() {
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="max-w-2xl">
-          <span className="text-sm font-semibold uppercase tracking-wider text-primary">What we do</span>
-          <h2 className="mt-2 text-3xl font-bold sm:text-4xl">All-in-one technology partner.</h2>
+          <span className="text-sm font-semibold uppercase tracking-wider text-primary">Services</span>
+          <h2 className="mt-2 text-3xl font-bold sm:text-4xl">What we do.</h2>
         </div>
         <Button asChild variant="outline"><Link to="/services">All services <ArrowRight /></Link></Button>
       </div>
@@ -133,18 +132,18 @@ function TestimonialsSection() {
 
   return (
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-      <div className="rounded-3xl bg-gradient-hero p-10 text-white shadow-elegant sm:p-16">
-        <span className="text-sm font-semibold uppercase tracking-wider text-white/70">Client love</span>
-        <blockquote className="mt-4 max-w-4xl font-display text-2xl font-medium leading-snug sm:text-3xl lg:text-4xl">
+      <div className="rounded-2xl border border-border bg-card p-10 shadow-card-soft sm:p-14">
+        <span className="text-sm font-semibold uppercase tracking-wider text-primary">What clients say</span>
+        <blockquote className="mt-4 max-w-4xl font-display text-2xl font-medium leading-snug sm:text-3xl">
           "{t.quote}"
         </blockquote>
         <div className="mt-8 flex items-center gap-4">
-          <div className="grid h-12 w-12 place-items-center rounded-full bg-white/15 font-display font-bold backdrop-blur">
+          <div className="grid h-12 w-12 place-items-center rounded-full bg-primary font-display font-bold text-primary-foreground">
             {t.initials}
           </div>
           <div>
             <div className="font-semibold">{t.name}</div>
-            <div className="text-sm text-white/70">{t.role} · {t.company}</div>
+            <div className="text-sm text-muted-foreground">{t.role} · {t.company}</div>
           </div>
         </div>
         <div className="mt-8 flex gap-2">
@@ -153,7 +152,7 @@ function TestimonialsSection() {
               key={i}
               aria-label={`Show testimonial ${i + 1}`}
               onClick={() => setIdx(i)}
-              className={`h-1.5 rounded-full transition-all ${i === idx ? "w-8 bg-white" : "w-4 bg-white/30 hover:bg-white/50"}`}
+              className={`h-1.5 rounded-full transition-all ${i === idx ? "w-8 bg-primary" : "w-4 bg-border hover:bg-muted-foreground/40"}`}
             />
           ))}
         </div>
@@ -166,24 +165,19 @@ function TestimonialsSection() {
 function CTA() {
   return (
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-      <div className="overflow-hidden rounded-3xl border border-border bg-card p-10 shadow-card-soft sm:p-16">
+      <div className="overflow-hidden rounded-2xl border border-border bg-card p-10 shadow-card-soft sm:p-16">
         <div className="grid items-center gap-8 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <h2 className="font-display text-3xl font-bold sm:text-4xl">
-              Have a project in mind? <span className="text-gradient-brand">Let's build it.</span>
+              Have a project? <span className="text-primary">Let's talk.</span>
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Free 30-minute discovery call. We'll help you scope, estimate, and de-risk.
+              Tell us what you're building. We'll reply with next steps, a timeline, and a clear price.
             </p>
-            <ul className="mt-6 space-y-2 text-sm">
-              {["No-obligation consultation", "Transparent pricing", "Ghanaian team, world-class delivery"].map((f) => (
-                <li key={f} className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-primary" /> {f}</li>
-              ))}
-            </ul>
           </div>
           <div className="flex flex-col gap-3">
-            <Button asChild variant="hero" size="xl"><Link to="/contact">Book a discovery call <ArrowRight /></Link></Button>
-            <Button asChild variant="outline" size="xl"><Link to="/services">Browse our services</Link></Button>
+            <Button asChild variant="hero" size="xl"><Link to="/contact" hash="contact-form">Contact us <ArrowRight /></Link></Button>
+            <Button asChild variant="outline" size="xl"><Link to="/services">Browse services</Link></Button>
           </div>
         </div>
       </div>
