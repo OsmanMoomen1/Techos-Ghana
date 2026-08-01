@@ -5,6 +5,7 @@ import { SiteLayout } from "@/components/site/SiteLayout";
 import { PageHeader } from "@/components/site/PageHeader";
 import { products, productCategories } from "@/lib/data";
 import { cn } from "@/lib/utils";
+import homeBg from "@/assets/home-bg.jpeg.asset.json";
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
@@ -31,6 +32,7 @@ function PortfolioPage() {
         eyebrow="Portfolio"
         title="Products & solutions we build."
         description="From everyday apps to specialized management systems and IT equipment explore the products that power Ghanaian businesses, schools, churches, and organizations."
+        backgroundImage={homeBg.url}
       />
 
       <section id="portfolio-list" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6 lg:px-8">
