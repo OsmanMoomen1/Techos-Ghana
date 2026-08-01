@@ -10,6 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { company } from "@/lib/data";
+import contactBg from "@/assets/contact-bg.jpg";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
