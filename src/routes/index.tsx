@@ -22,7 +22,6 @@ function HomePage() {
   return (
     <SiteLayout>
       <Hero />
-      <Stats />
       <ServicesPreview />
       <TestimonialsSection />
       <CTA />
