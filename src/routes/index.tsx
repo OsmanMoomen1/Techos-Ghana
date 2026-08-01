@@ -25,10 +25,47 @@ function HomePage() {
   return (
     <SiteLayout>
       <Hero />
+      <TrustedBy />
       <ServicesPreview />
       <TestimonialsSection />
       <CTA />
     </SiteLayout>
+  );
+}
+
+const trustedLogos = [
+  { name: "Dencare Recycle", src: dencareLogo.url },
+  { name: "Techos Food", src: techosFoodLogo.url },
+  { name: "Labito Pest Control Services", src: labitoLogo.url },
+];
+
+function TrustedBy() {
+  return (
+    <section className="border-b border-border bg-background py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 className="text-center font-display text-2xl font-bold uppercase tracking-tight sm:text-3xl">
+          Trusted by some of the biggest companies in Ghana
+        </h2>
+        <ul className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-3">
+          {trustedLogos.map((l) => (
+            <li
+              key={l.name}
+              className="flex flex-col items-center gap-4 rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant"
+            >
+              <img
+                src={l.src}
+                alt={`${l.name} logo`}
+                loading="lazy"
+                width={160}
+                height={160}
+                className="h-24 w-auto object-contain"
+              />
+              <span className="text-center text-sm font-semibold text-muted-foreground">{l.name}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
   );
 }
 
