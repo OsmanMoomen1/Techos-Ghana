@@ -70,6 +70,7 @@ function ContactPage() {
         eyebrow="Contact"
         title="Let's build something great together."
         description="Tell us about your project. We typically reply within one business day."
+        backgroundImage={contactBg}
       />
 
       <section id="contact-form" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6 lg:px-8">
