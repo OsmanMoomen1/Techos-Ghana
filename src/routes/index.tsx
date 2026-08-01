@@ -4,6 +4,9 @@ import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { services, testimonials } from "@/lib/data";
 import homeBg from "@/assets/home-bg.jpeg.asset.json";
+import labitoLogo from "@/assets/labito.jpeg.asset.json";
+import techosFoodLogo from "@/assets/techos-food.jpeg.asset.json";
+import dencareLogo from "@/assets/dencare-recycle.jpeg.asset.json";
 import { useEffect, useState } from "react";
 
 export const Route = createFileRoute("/")({
