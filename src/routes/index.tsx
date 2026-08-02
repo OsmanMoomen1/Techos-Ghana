@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { services, testimonials } from "@/lib/data";
 import homeBg from "@/assets/home-bg.jpeg.asset.json";
+import heroTechBg from "@/assets/hero-tech-bg.jpg";
 import labitoLogo from "@/assets/labito.jpeg.asset.json";
 import techosFoodLogo from "@/assets/techos-food.jpeg.asset.json";
 import dencareLogo from "@/assets/dencare-recycle.jpeg.asset.json";
