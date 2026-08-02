@@ -103,24 +103,24 @@ function SolutionsSection() {
         <Button asChild variant="red"><Link to="/services">All services <ArrowRight /></Link></Button>
       </div>
 
-      <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-14 grid gap-6 [perspective:1200px] sm:grid-cols-2 lg:grid-cols-4">
         {services.slice(0, 4).map((s, i) => {
           const Icon = s.icon;
           return (
             <Link
               key={s.slug}
               to="/services"
-              className="group flex flex-col bg-card p-7 transition-smooth hover:bg-muted/60"
+              className="group relative flex flex-col rounded-2xl border border-border bg-card p-7 shadow-lg transition-all duration-500 [transform-style:preserve-3d] hover:-translate-y-2 hover:shadow-2xl hover:[transform:rotateX(4deg)_rotateY(-4deg)_translateZ(24px)]"
             >
-              <span className="font-display text-sm font-bold text-muted-foreground">
-                {String(i + 1).padStart(2, "0")}.
+              <span className="absolute right-6 top-5 font-display text-5xl font-bold text-muted/20 [transform:translateZ(12px)]">
+                {String(i + 1).padStart(2, "0")}
               </span>
-              <div className={`mt-6 grid h-12 w-12 place-items-center rounded-xl text-white ${s.accent === "blue" ? "bg-primary" : "bg-brand-red"}`}>
+              <div className={`relative mt-2 grid h-12 w-12 place-items-center rounded-xl text-white shadow-md [transform:translateZ(28px)] ${s.accent === "blue" ? "bg-primary" : "bg-brand-red"}`}>
                 <Icon className="h-6 w-6" />
               </div>
-              <h3 className="mt-6 font-display text-lg font-semibold">{s.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
-              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary opacity-0 transition-smooth group-hover:opacity-100">
+              <h3 className="relative mt-6 font-display text-lg font-semibold [transform:translateZ(20px)]">{s.title}</h3>
+              <p className="relative mt-3 text-sm leading-relaxed text-muted-foreground [transform:translateZ(16px)]">{s.description}</p>
+              <span className="relative mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary opacity-0 transition-smooth group-hover:opacity-100 [transform:translateZ(24px)]">
                 Learn more <ArrowRight className="h-4 w-4" />
               </span>
             </Link>
