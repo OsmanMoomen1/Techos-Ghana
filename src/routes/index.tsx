@@ -25,9 +25,9 @@ function HomePage() {
   return (
     <SiteLayout>
       <Hero />
-      <TrustedBy />
       <ServicesPreview />
       <TestimonialsSection />
+      <TrustedBy />
       <CTA />
     </SiteLayout>
   );
