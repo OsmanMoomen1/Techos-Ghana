@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { services, testimonials } from "@/lib/data";
 import homeBg from "@/assets/home-bg.jpeg.asset.json";
+import heroTechBg from "@/assets/hero-tech-bg.jpg";
 import labitoLogo from "@/assets/labito.jpeg.asset.json";
 import techosFoodLogo from "@/assets/techos-food.jpeg.asset.json";
 import dencareLogo from "@/assets/dencare-recycle.jpeg.asset.json";
@@ -35,8 +36,17 @@ function HomePage() {
 
 function Hero() {
   return (
-    <section className="border-b border-border bg-muted/40">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-28">
+    <section className="relative overflow-hidden border-b border-border">
+      <img
+        src={heroTechBg}
+        alt=""
+        aria-hidden
+        className="absolute inset-0 h-full w-full object-cover"
+        width={1920}
+        height={1080}
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/60" />
+      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-28">
         <div>
           <span className="text-sm font-bold uppercase tracking-[0.2em] text-primary">Welcome</span>
           <h1 className="mt-5 font-display text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
