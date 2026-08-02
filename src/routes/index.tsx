@@ -46,7 +46,7 @@ function Hero() {
             Techos Ghana designs and build software, websites, and mobile apps that help businesses move faster, more efficient and reach more customers.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
-            <Button asChild variant="red" size="xl">
+            <Button asChild variant="default" size="xl">
               <Link to="/contact" hash="contact-form">
                 Start your project <ArrowRight />
               </Link>
