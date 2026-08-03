@@ -14,6 +14,8 @@ import {
   MessageSquare,
   type LucideIcon,
 } from "lucide-react";
+import dencareRecycleImg from "@/assets/dencare-recycle.jpeg.asset.json";
+import labitoImg from "@/assets/labito.jpeg.asset.json";
 
 export interface Service {
   slug: string;
