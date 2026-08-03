@@ -246,8 +246,8 @@ export const company = {
   whatsapp: "0507194960",
   whatsappLink: "https://wa.me/233507194960?text=Hello%20Techos%20Ghana",
   email: "techosghana@gmail.com",
-  address: "\u00a0Sefwi-Bekwai, Western North, Ghana",
-  digitalAddress: "WB-2914-0415",
+  address: "\u00a0Western North, Ghana",
+  digitalAddress: "",
   social: {
     twitter: "https://x.com/techosghana?",
     linkedin: "https://linkedin.com/company/techosghana",
