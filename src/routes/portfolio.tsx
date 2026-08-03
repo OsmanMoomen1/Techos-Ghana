@@ -57,22 +57,37 @@ function PortfolioPage() {
           {items.map((p) => {
             const Icon = p.icon;
             return (
-              <article key={p.slug} className="group relative overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
-                <div className={`grid h-12 w-12 place-items-center rounded-xl text-white ${p.accent === "blue" ? "bg-gradient-blue" : "bg-gradient-red"}`}>
-                  <Icon className="h-6 w-6" />
+              <article key={p.slug} className="group relative overflow-hidden rounded-2xl border border-border bg-card shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
+                {p.imageUrl ? (
+                  <div className="relative h-44 overflow-hidden">
+                    <img
+                      src={p.imageUrl}
+                      alt={p.title}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-card/90 to-transparent" />
+                  </div>
+                ) : null}
+                <div className="p-6">
+                  <div className="flex items-start justify-between gap-4">
+                    <div className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl text-white ${p.accent === "blue" ? "bg-gradient-blue" : "bg-gradient-red"}`}>
+                      <Icon className="h-6 w-6" />
+                    </div>
+                    <span className="rounded-full bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-wider text-secondary-foreground">
+                      {p.category}
+                    </span>
+                  </div>
+                  <h3 className="mt-4 font-display text-lg font-semibold">{p.title}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">{p.description}</p>
+                  <ul className="mt-4 space-y-1.5 text-sm">
+                    {p.features.map((f) => (
+                      <li key={f} className="flex items-center gap-2 text-muted-foreground">
+                        <CheckCircle2 className={`h-4 w-4 ${p.accent === "blue" ? "text-primary" : "text-destructive"}`} /> {f}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <div className="mt-4 flex items-center justify-between text-xs">
-                  <span className="font-semibold uppercase tracking-wider text-primary">{p.category}</span>
-                </div>
-                <h3 className="mt-2 font-display text-lg font-semibold">{p.title}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{p.description}</p>
-                <ul className="mt-4 space-y-1.5 text-sm">
-                  {p.features.map((f) => (
-                    <li key={f} className="flex items-center gap-2 text-muted-foreground">
-                      <CheckCircle2 className={`h-4 w-4 ${p.accent === "blue" ? "text-primary" : "text-destructive"}`} /> {f}
-                    </li>
-                  ))}
-                </ul>
               </article>
             );
           })}
