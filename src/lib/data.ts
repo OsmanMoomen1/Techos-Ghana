@@ -14,6 +14,8 @@ import {
   MessageSquare,
   type LucideIcon,
 } from "lucide-react";
+import dencareRecycleImg from "@/assets/dencare-recycle.jpeg.asset.json";
+import labitoImg from "@/assets/labito.jpeg.asset.json";
 
 export interface Service {
   slug: string;
@@ -122,7 +124,8 @@ export interface Product {
   icon: LucideIcon;
   features: string[];
   accent: "blue" | "red";
-  category: "App";
+  category: "App" | "Website";
+  imageUrl?: string;
 }
 
 export const products: Product[] = [
@@ -144,9 +147,29 @@ export const products: Product[] = [
     accent: "red",
     category: "App",
   },
+  {
+    slug: "dencare-recycle",
+    title: "DencareRecycle",
+    description: "A clean, responsive website for a recycling and environmental care initiative — built to educate visitors, showcase services, and drive community engagement.",
+    icon: Globe,
+    features: ["Responsive landing pages", "Service showcase", "Contact & inquiry forms"],
+    accent: "red",
+    category: "Website",
+    imageUrl: dencareRecycleImg.url,
+  },
+  {
+    slug: "labito-pest-control",
+    title: "Labito Pest Control Services",
+    description: "A professional business website for pest control services — designed to build trust, explain treatments, and make booking inspections effortless.",
+    icon: Globe,
+    features: ["Service detail pages", "Quote request flow", "Mobile-friendly design"],
+    accent: "blue",
+    category: "Website",
+    imageUrl: labitoImg.url,
+  },
 ];
 
-export const productCategories = ["All", "App"] as const;
+export const productCategories = ["All", "App", "Website"] as const;
 
 export interface Testimonial {
   id: string;
