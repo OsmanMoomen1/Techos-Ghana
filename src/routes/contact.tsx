@@ -136,10 +136,10 @@ function Field({ label, id, error, children }: { label: string; id: string; erro
   );
 }
 
-function ContactCard({ icon: Icon, title, body, href }: { icon: typeof Mail; title: string; body: string; href?: string }) {
+function ContactCard({ icon: Icon, title, body, href, variant = "blue" }: { icon: typeof Mail; title: string; body: string; href?: string; variant?: "blue" | "red" }) {
   const inner = (
     <div className="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-smooth hover:-translate-y-0.5 hover:shadow-elegant">
-      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-primary text-white">
+      <div className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl text-white ${variant === "red" ? "bg-brand-red" : "bg-primary"}`}>
         <Icon className="h-5 w-5" />
       </div>
       <div>
