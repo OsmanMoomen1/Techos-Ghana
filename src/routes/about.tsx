@@ -73,7 +73,7 @@ function AboutPage() {
               const Icon = v.icon;
               return (
                 <div key={v.title} className="rounded-2xl border border-border bg-card p-8 shadow-card-soft">
-                  <div className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-brand text-white">
+                  <div className="grid h-12 w-12 place-items-center rounded-xl bg-primary text-white">
                     <Icon className="h-6 w-6" />
                   </div>
                   <h3 className="mt-5 font-display text-xl font-semibold">{v.title}</h3>
