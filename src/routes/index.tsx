@@ -99,7 +99,7 @@ function SolutionsSection() {
             When you look at challenges differently, better solutions follow
           </h2>
         </div>
-        <Button asChild variant="red"><Link to="/services">All services <ArrowRight /></Link></Button>
+        <Button asChild variant="default"><Link to="/services">All services <ArrowRight /></Link></Button>
       </div>
 
       <div className="mt-14 grid gap-6 [perspective:1200px] sm:grid-cols-2 lg:grid-cols-4">
