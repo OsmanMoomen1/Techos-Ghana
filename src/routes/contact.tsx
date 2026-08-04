@@ -76,7 +76,7 @@ function ContactPage() {
       <section id="contact-form" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
           <div className="space-y-6">
-            <ContactCard icon={MapPin} title="Office" body={company.address} />
+            <ContactCard icon={MapPin} title="Office" body={company.address} variant="red" />
             <ContactCard icon={Phone} title="Phone" body={company.phone} href={`tel:${company.phone}`} />
             <ContactCard icon={MessageCircle} title="WhatsApp" body={company.whatsapp} href={company.whatsappLink} />
             <ContactCard icon={Mail} title="Email" body={company.email} href={`mailto:${company.email}`} />
@@ -136,10 +136,10 @@ function Field({ label, id, error, children }: { label: string; id: string; erro
   );
 }
 
-function ContactCard({ icon: Icon, title, body, href }: { icon: typeof Mail; title: string; body: string; href?: string }) {
+function ContactCard({ icon: Icon, title, body, href, variant = "blue" }: { icon: typeof Mail; title: string; body: string; href?: string; variant?: "blue" | "red" }) {
   const inner = (
     <div className="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-smooth hover:-translate-y-0.5 hover:shadow-elegant">
-      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-primary text-white">
+      <div className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl text-white ${variant === "red" ? "bg-brand-red" : "bg-primary"}`}>
         <Icon className="h-5 w-5" />
       </div>
       <div>
