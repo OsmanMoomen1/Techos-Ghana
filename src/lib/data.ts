@@ -132,7 +132,7 @@ export const products: Product[] = [
   {
     slug: "techos-food",
     title: "Techos Food",
-    description: "A food delivery app that connects hungry customers with their favorite restaurants and vendors across Ghana — order, pay, and track deliveries in real time.",
+    description: "A food delivery app that connects hungry customers with their favorite restaurants and vendors across Ghana\u00a0 order, pay, and track deliveries in real time.",
     icon: Smartphone,
     features: ["Browse & order meals", "Secure in-app payments", "Live delivery tracking"],
     accent: "blue",
@@ -141,7 +141,7 @@ export const products: Product[] = [
   {
     slug: "techos-ride",
     title: "Techos Ride",
-    description: "A modern ride-hailing app for safe, reliable, and affordable transport across Ghana — book a ride in seconds, track your driver, and pay cashless.",
+    description: "A modern ride-hailing app for safe, reliable, and affordable transport across Ghana\u00a0 book a ride in seconds, track your driver, and pay cashless.",
     icon: Car,
     features: ["On-demand ride booking", "Driver & trip tracking", "Cashless payments"],
     accent: "red",
@@ -150,7 +150,7 @@ export const products: Product[] = [
   {
     slug: "dencare-recycle",
     title: "DencareRecycle",
-    description: "A clean, responsive website for a recycling and environmental care initiative — built to educate visitors, showcase services, and drive community engagement.",
+    description: "A clean, responsive website for a recycling and environmental care initiative\u00a0 built to educate visitors, showcase services, and drive community engagement.",
     icon: Globe,
     features: ["Responsive landing pages", "Service showcase", "Contact & inquiry forms"],
     accent: "red",
@@ -160,7 +160,7 @@ export const products: Product[] = [
   {
     slug: "labito-pest-control",
     title: "Labito Pest Control Services",
-    description: "A professional business website for pest control services — designed to build trust, explain treatments, and make booking inspections effortless.",
+    description: "A professional business website for pest control services\u00a0 designed to build trust, explain treatments, and make booking inspections effortless.",
     icon: Globe,
     features: ["Service detail pages", "Quote request flow", "Mobile-friendly design"],
     accent: "blue",
