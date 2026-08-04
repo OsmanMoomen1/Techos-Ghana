@@ -69,11 +69,11 @@ function AboutPage() {
       <section className="bg-secondary/40 py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 lg:grid-cols-3">
-            {values.map((v) => {
+            {values.map((v, i) => {
               const Icon = v.icon;
               return (
                 <div key={v.title} className="rounded-2xl border border-border bg-card p-8 shadow-card-soft">
-                  <div className="grid h-12 w-12 place-items-center rounded-xl bg-primary text-white">
+                  <div className={`grid h-12 w-12 place-items-center rounded-xl text-white ${i === 1 ? "bg-brand-red" : "bg-primary"}`}>
                     <Icon className="h-6 w-6" />
                   </div>
                   <h3 className="mt-5 font-display text-xl font-semibold">{v.title}</h3>
