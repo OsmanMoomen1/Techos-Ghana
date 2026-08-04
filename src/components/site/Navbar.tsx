@@ -74,7 +74,7 @@ export function Navbar() {
                 {item.label}
               </Link>
             ))}
-            <Button asChild variant="red" className="mt-2 w-full">
+            <Button asChild variant="default" className="mt-2 w-full">
               <Link to="/contact" hash="contact-form" onClick={() => setOpen(false)}>
                 Get a quote
               </Link>
