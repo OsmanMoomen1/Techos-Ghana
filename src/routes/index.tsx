@@ -219,7 +219,7 @@ function CTA() {
             </p>
           </div>
           <div className="flex flex-col gap-3">
-            <Button asChild variant="red" size="xl"><Link to="/contact" hash="contact-form">Contact us <ArrowRight /></Link></Button>
+            <Button asChild variant="default" size="xl"><Link to="/contact" hash="contact-form">Contact us <ArrowRight /></Link></Button>
             <Button asChild variant="outline" size="xl"><Link to="/services">Browse services</Link></Button>
           </div>
         </div>
