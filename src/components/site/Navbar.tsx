@@ -43,7 +43,7 @@ export function Navbar() {
         </nav>
 
         <div className="hidden lg:block">
-          <Button asChild variant="red" size="sm">
+          <Button asChild variant="default" size="sm">
             <Link to="/contact" hash="contact-form">Get a quote</Link>
           </Button>
         </div>
