@@ -44,7 +44,7 @@ function PortfolioPage() {
               className={cn(
                 "rounded-full border px-4 py-2 text-sm font-medium transition-smooth",
                 filter === c
-                  ? "border-transparent bg-gradient-brand text-white shadow-elegant"
+                  ? "border-transparent bg-primary text-white shadow-elegant"
                   : "border-border bg-card text-muted-foreground hover:border-primary hover:text-foreground",
               )}
             >
