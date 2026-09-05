@@ -58,10 +58,15 @@ function ContactPage() {
       return;
     }
     setSubmitting(true);
-    await new Promise((r) => setTimeout(r, 700));
-    setSubmitting(false);
-    toast.success("Thanks! We'll get back to you within one business day.");
-    setForm({ name: "", email: "", phone: "", subject: "", message: "" });
+    try {
+      await send({ data: result.data });
+      toast.success("Thanks! We'll get back to you within one business day.");
+      setForm({ name: "", email: "", phone: "", subject: "", message: "" });
+    } catch {
+      toast.error("Sorry, your message could not be sent. Please try again or call us.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
