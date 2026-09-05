@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useServerFn } from "@tanstack/react-start";
+import { submitContactMessage } from "@/lib/content.functions";
 import { useState } from "react";
 import { z } from "zod";
 import { Mail, Phone, MapPin, MessageCircle, Send } from "lucide-react";
