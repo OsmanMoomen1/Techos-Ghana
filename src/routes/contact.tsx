@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useServerFn } from "@tanstack/react-start";
+import { submitContactMessage } from "@/lib/content.functions";
 import { useState } from "react";
 import { z } from "zod";
 import { Mail, Phone, MapPin, MessageCircle, Send } from "lucide-react";
@@ -38,6 +40,7 @@ function ContactPage() {
   const [form, setForm] = useState<Form>({ name: "", email: "", phone: "", subject: "", message: "" });
   const [errors, setErrors] = useState<Partial<Record<keyof Form, string>>>({});
   const [submitting, setSubmitting] = useState(false);
+  const send = useServerFn(submitContactMessage);
 
   const update = (k: keyof Form) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setForm({ ...form, [k]: e.target.value });
@@ -58,10 +61,15 @@ function ContactPage() {
       return;
     }
     setSubmitting(true);
-    await new Promise((r) => setTimeout(r, 700));
-    setSubmitting(false);
-    toast.success("Thanks! We'll get back to you within one business day.");
-    setForm({ name: "", email: "", phone: "", subject: "", message: "" });
+    try {
+      await send({ data: result.data });
+      toast.success("Thanks! We'll get back to you within one business day.");
+      setForm({ name: "", email: "", phone: "", subject: "", message: "" });
+    } catch {
+      toast.error("Sorry, your message could not be sent. Please try again or call us.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
