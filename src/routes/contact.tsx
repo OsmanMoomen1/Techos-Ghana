@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { company } from "@/lib/data";
+import { useSiteSettings } from "@/hooks/use-site-settings";
 import contactBg from "@/assets/contact-bg.jpg";
 
 export const Route = createFileRoute("/contact")({
@@ -37,6 +37,7 @@ const schema = z.object({
 type Form = z.infer<typeof schema>;
 
 function ContactPage() {
+  const company = useSiteSettings();
   const [form, setForm] = useState<Form>({ name: "", email: "", phone: "", subject: "", message: "" });
   const [errors, setErrors] = useState<Partial<Record<keyof Form, string>>>({});
   const [submitting, setSubmitting] = useState(false);
