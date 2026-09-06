@@ -2,7 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site/SiteLayout";
-import { services, testimonials } from "@/lib/data";
+import { getHomeContent, type ServiceRow, type TestimonialRow } from "@/lib/content.functions";
+import { getIcon } from "@/lib/icons";
 import homeBg from "@/assets/home-bg.jpeg.asset.json";
 import heroTechBg from "@/assets/hero-tech-bg.jpg";
 import labitoLogo from "@/assets/labito.jpeg.asset.json";
@@ -19,15 +20,17 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: "Full-service technology partner: software, web, mobile, management systems, IT equipment, marketing, training." },
     ],
   }),
+  loader: () => getHomeContent(),
   component: HomePage,
 });
 
 function HomePage() {
+  const { services, testimonials } = Route.useLoaderData();
   return (
     <SiteLayout>
       <Hero />
-      <SolutionsSection />
-      <TestimonialsSection />
+      <SolutionsSection services={services} />
+      <TestimonialsSection testimonials={testimonials} />
       <TrustedBy />
       <CTA />
     </SiteLayout>
@@ -89,7 +92,7 @@ function Hero() {
   );
 }
 
-function SolutionsSection() {
+function SolutionsSection({ services }: { services: ServiceRow[] }) {
   return (
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-end justify-between gap-6">
@@ -104,7 +107,7 @@ function SolutionsSection() {
 
       <div className="mt-14 grid gap-6 [perspective:1200px] sm:grid-cols-2 lg:grid-cols-4">
         {services.slice(0, 4).map((s, i) => {
-          const Icon = s.icon;
+          const Icon = getIcon(s.icon);
           return (
             <Link
               key={s.slug}
@@ -130,13 +133,15 @@ function SolutionsSection() {
   );
 }
 
-function TestimonialsSection() {
+function TestimonialsSection({ testimonials }: { testimonials: TestimonialRow[] }) {
   const [idx, setIdx] = useState(0);
   useEffect(() => {
+    if (testimonials.length < 2) return;
     const t = setInterval(() => setIdx((i) => (i + 1) % testimonials.length), 6000);
     return () => clearInterval(t);
-  }, []);
+  }, [testimonials]);
   const t = testimonials[idx];
+  if (!t) return null;
 
   return (
     <section className="border-y border-border bg-muted/40 py-20">

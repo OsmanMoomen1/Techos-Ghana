@@ -4,10 +4,11 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toast } from "sonner";
-import { company } from "@/lib/data";
+import { useSiteSettings } from "@/hooks/use-site-settings";
 import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
 
 export function Footer() {
+  const company = useSiteSettings();
   const [email, setEmail] = useState("");
 
   const handleSubscribe = (e: React.FormEvent) => {
