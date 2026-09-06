@@ -1,0 +1,3 @@
+UPDATE public.products SET image_url = '/__l5e/assets-v1/9cdbd3eb-a0b9-4e8c-88fd-7814da26b37b/techos-food.jpeg' WHERE slug = 'techos-food';
+UPDATE public.products SET image_url = '/__l5e/assets-v1/60bd843b-3829-4ae2-a315-5ecc96dd3206/dencare-recycle.jpeg' WHERE slug = 'dencare-recycle';
+UPDATE public.products SET image_url = '/__l5e/assets-v1/ac85cd0d-417a-4aa0-8b81-432709e4c64a/labito.jpeg' WHERE slug = 'labito-pest-control';
