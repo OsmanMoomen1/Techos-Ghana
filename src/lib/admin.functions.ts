@@ -66,6 +66,8 @@ const listField = z
       .filter(Boolean),
   );
 
+const optionalUrl = z.string().trim().max(1000).optional().or(z.literal(""));
+
 const serviceSchema = z.object({
   id: z.string().uuid().optional(),
   slug: z.string().trim().min(2).max(80),
@@ -75,6 +77,8 @@ const serviceSchema = z.object({
   features: listField,
   accent: z.enum(["blue", "red"]).default("blue"),
   sort_order: z.coerce.number().int().min(0).max(999).default(0),
+  image_url: optionalUrl,
+  link_url: optionalUrl,
 });
 
 export const saveService = createServerFn({ method: "POST" })
@@ -83,7 +87,8 @@ export const saveService = createServerFn({ method: "POST" })
   .handler(async ({ data, context }) => {
     await assertAdmin(context as any);
     const supabase = (context as any).supabase;
-    const { id, ...values } = data;
+    const { id, image_url, link_url, ...rest } = data;
+    const values = { ...rest, image_url: image_url || null, link_url: link_url || null };
     const { error } = id
       ? await supabase.from("services").update(values).eq("id", id)
       : await supabase.from("services").insert(values);
