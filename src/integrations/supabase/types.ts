@@ -57,6 +57,7 @@ export type Database = {
           icon: string
           id: string
           image_url: string | null
+          link_url: string | null
           slug: string
           sort_order: number
           title: string
@@ -71,6 +72,7 @@ export type Database = {
           icon?: string
           id?: string
           image_url?: string | null
+          link_url?: string | null
           slug: string
           sort_order?: number
           title: string
@@ -85,6 +87,7 @@ export type Database = {
           icon?: string
           id?: string
           image_url?: string | null
+          link_url?: string | null
           slug?: string
           sort_order?: number
           title?: string
@@ -100,6 +103,8 @@ export type Database = {
           features: string[]
           icon: string
           id: string
+          image_url: string | null
+          link_url: string | null
           slug: string
           sort_order: number
           title: string
@@ -112,6 +117,8 @@ export type Database = {
           features?: string[]
           icon?: string
           id?: string
+          image_url?: string | null
+          link_url?: string | null
           slug: string
           sort_order?: number
           title: string
@@ -124,6 +131,8 @@ export type Database = {
           features?: string[]
           icon?: string
           id?: string
+          image_url?: string | null
+          link_url?: string | null
           slug?: string
           sort_order?: number
           title?: string
