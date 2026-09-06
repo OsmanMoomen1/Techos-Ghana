@@ -5,7 +5,8 @@ import { SiteLayout } from "@/components/site/SiteLayout";
 import { PageHeader } from "@/components/site/PageHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { services } from "@/lib/data";
+import { getServices } from "@/lib/content.functions";
+import { getIcon } from "@/lib/icons";
 import servicesBg from "@/assets/services-bg.jpeg.asset.json";
 
 export const Route = createFileRoute("/services")({
@@ -17,10 +18,12 @@ export const Route = createFileRoute("/services")({
       { property: "og:description", content: "End-to-end technology services to power your business: from custom software to management systems and IT equipment." },
     ],
   }),
+  loader: () => getServices(),
   component: ServicesPage,
 });
 
 function ServicesPage() {
+  const services = Route.useLoaderData();
   const [q, setQ] = useState("");
   const filtered = useMemo(() => {
     const term = q.toLowerCase().trim();
@@ -31,7 +34,7 @@ function ServicesPage() {
         s.description.toLowerCase().includes(term) ||
         s.features.some((f) => f.toLowerCase().includes(term)),
     );
-  }, [q]);
+  }, [q, services]);
 
   return (
     <SiteLayout>
@@ -62,7 +65,7 @@ function ServicesPage() {
         ) : (
           <div className="grid gap-6 md:grid-cols-2">
             {filtered.map((s) => {
-              const Icon = s.icon;
+              const Icon = getIcon(s.icon);
               return (
                 <article
                   key={s.slug}

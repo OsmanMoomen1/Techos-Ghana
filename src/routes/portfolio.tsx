@@ -3,7 +3,9 @@ import { useMemo, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { PageHeader } from "@/components/site/PageHeader";
-import { products, productCategories } from "@/lib/data";
+import { productCategories } from "@/lib/data";
+import { getProducts } from "@/lib/content.functions";
+import { getIcon } from "@/lib/icons";
 import { cn } from "@/lib/utils";
 import homeBg from "@/assets/home-bg.jpeg.asset.json";
 
@@ -16,14 +18,16 @@ export const Route = createFileRoute("/portfolio")({
       { property: "og:description", content: "Ready-to-deploy apps, management systems, and IT hardware built for Ghanaian businesses, schools, churches, and organizations." },
     ],
   }),
+  loader: () => getProducts(),
   component: PortfolioPage,
 });
 
 function PortfolioPage() {
+  const products = Route.useLoaderData();
   const [filter, setFilter] = useState<(typeof productCategories)[number]>("All");
   const items = useMemo(
     () => (filter === "All" ? products : products.filter((p) => p.category === filter)),
-    [filter],
+    [filter, products],
   );
 
   return (
@@ -55,13 +59,13 @@ function PortfolioPage() {
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((p) => {
-            const Icon = p.icon;
+            const Icon = getIcon(p.icon);
             return (
               <article key={p.slug} className="group relative overflow-hidden rounded-2xl border border-border bg-card shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
-                {p.imageUrl ? (
+                {p.image_url ? (
                   <div className="relative h-44 overflow-hidden">
                     <img
-                      src={p.imageUrl}
+                      src={p.image_url}
                       alt={p.title}
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                       loading="lazy"
