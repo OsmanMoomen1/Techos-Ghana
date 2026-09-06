@@ -87,7 +87,8 @@ export const saveService = createServerFn({ method: "POST" })
   .handler(async ({ data, context }) => {
     await assertAdmin(context as any);
     const supabase = (context as any).supabase;
-    const { id, ...values } = data;
+    const { id, image_url, link_url, ...rest } = data;
+    const values = { ...rest, image_url: image_url || null, link_url: link_url || null };
     const { error } = id
       ? await supabase.from("services").update(values).eq("id", id)
       : await supabase.from("services").insert(values);
