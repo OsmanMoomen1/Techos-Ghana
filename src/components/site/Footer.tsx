@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toast } from "sonner";
 import { useSiteSettings } from "@/hooks/use-site-settings";
-import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
+import logoAsset from "@/assets/techos-logo.jpg.asset.json";
 
 export function Footer() {
   const company = useSiteSettings();

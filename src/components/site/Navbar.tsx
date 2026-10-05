@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
+import logoAsset from "@/assets/techos-logo.jpg.asset.json";
 
 const nav = [
   { to: "/", label: "Home", hash: undefined },
