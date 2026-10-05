@@ -5,7 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
+import logoAsset from "@/assets/techos-logo.jpg.asset.json";
 
 export const Route = createFileRoute("/auth")({
   head: () => ({

@@ -10,7 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import logoAsset from "@/assets/techos-ghana-logo.jpeg.asset.json";
+import logoAsset from "@/assets/techos-logo.jpg.asset.json";
 import {
   getAdminOverview,
   setMessageRead,
