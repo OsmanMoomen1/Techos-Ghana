@@ -134,8 +134,8 @@ function AdminPage() {
               saveFn={saveProduct}
               deleteFn={deleteProduct}
               label="portfolio item"
-              blank={{ slug: "", title: "", description: "", icon: "Globe", features: "", accent: "blue", category: "App", image_url: "", sort_order: 0 }}
-              fields={[...serviceFields, { key: "category", label: "Category (App or Website)" }, { key: "image_url", label: "Image link (optional)" }]}
+              blank={{ slug: "", title: "", description: "", icon: "Globe", features: "", accent: "blue", category: "App", image_url: "", link_url: "", sort_order: 0 }}
+              fields={[...serviceFields, { key: "category", label: "Category (App or Website)" }, { key: "image_url", label: "Image link (optional)" }, { key: "link_url", label: "Website or app link (optional)" }]}
             />
           </TabsContent>
 

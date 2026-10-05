@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2, ExternalLink } from "lucide-react";
 import { SiteLayout } from "@/components/site/SiteLayout";
 import { PageHeader } from "@/components/site/PageHeader";
 import { productCategories } from "@/lib/data";
@@ -62,6 +62,15 @@ function PortfolioPage() {
             const Icon = getIcon(p.icon);
             return (
               <article key={p.slug} className="group relative overflow-hidden rounded-2xl border border-border bg-card shadow-card-soft transition-smooth hover:-translate-y-1 hover:shadow-elegant">
+                {p.link_url ? (
+                  <a
+                    href={p.link_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Visit ${p.title} website`}
+                    className="absolute inset-0 z-10 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                  />
+                ) : null}
                 {p.image_url ? (
                   <div className="relative h-44 overflow-hidden">
                     <img
@@ -91,6 +100,11 @@ function PortfolioPage() {
                       </li>
                     ))}
                   </ul>
+                  {p.link_url ? (
+                    <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+                      Visit website <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                  ) : null}
                 </div>
               </article>
             );
