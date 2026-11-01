@@ -48,13 +48,17 @@ function Hero() {
         width={1920}
         height={1080}
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/60" />
+      <div className="absolute inset-0 bg-background/90" />
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-28">
         <div>
-          <h1 className="font-display text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
+          <span className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-primary">
+            <span className="h-2 w-2 bg-primary" aria-hidden /> Welcome / Techos Ghana
+          </span>
+          <h1 className="mt-6 font-display text-5xl font-extrabold leading-[0.95] tracking-tighter sm:text-6xl lg:text-7xl">
             Uplifting Ghana's Digital Future with AI and Software Services.
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-8 font-mono text-xs uppercase tracking-[0.15em] text-primary">Software / Web / Mobile / AI</p>
+          <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">
             Techos Ghana designs and build software, websites, and mobile apps that help businesses move faster, more efficient and reach more customers.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
@@ -70,7 +74,7 @@ function Hero() {
         </div>
 
         <div className="relative">
-          <div className="overflow-hidden rounded-[2rem] bg-secondary">
+          <div className="overflow-hidden bg-secondary">
             <img
               src={homeBg.url}
               alt="Techos Ghana engineering team at work"
@@ -79,7 +83,7 @@ function Hero() {
               className="h-[22rem] w-full object-cover sm:h-[30rem]"
             />
           </div>
-          <div className="relative -mt-10 ml-4 mr-4 rounded-2xl border border-border bg-card p-6 shadow-elegant sm:-mt-14 sm:ml-10">
+          <div className="relative -mt-10 ml-4 mr-4 border border-border bg-card p-6 shadow-card-soft sm:-mt-14 sm:ml-10">
             <Quote className="h-6 w-6 text-primary" aria-hidden />
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               Behind every complex problem is a simple, innovative solution waiting to be discovered. We take the time to
@@ -97,7 +101,7 @@ function SolutionsSection({ services }: { services: ServiceRow[] }) {
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-end justify-between gap-6">
         <div className="max-w-2xl">
-          <span className="text-sm font-bold uppercase tracking-[0.2em] text-primary">Our solutions</span>
+          <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary">Our solutions</span>
           <h2 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">
             When you look at challenges differently, better solutions follow
           </h2>
@@ -112,12 +116,12 @@ function SolutionsSection({ services }: { services: ServiceRow[] }) {
             <Link
               key={s.slug}
               to="/services"
-              className="group relative flex flex-col rounded-2xl border border-border bg-card p-7 shadow-lg transition-all duration-500 [transform-style:preserve-3d] hover:-translate-y-2 hover:shadow-2xl hover:[transform:rotateX(4deg)_rotateY(-4deg)_translateZ(24px)]"
+              className="group relative flex flex-col border border-border bg-card p-7 shadow-lg transition-all duration-500 [transform-style:preserve-3d] hover:-translate-y-2 hover:shadow-2xl hover:[transform:rotateX(4deg)_rotateY(-4deg)_translateZ(24px)]"
             >
               <span className="absolute right-6 top-5 font-display text-5xl font-bold text-muted/20 [transform:translateZ(12px)]">
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <div className={`relative mt-2 grid h-12 w-12 place-items-center rounded-xl text-white shadow-md [transform:translateZ(28px)] ${s.accent === "blue" ? "bg-primary" : "bg-brand-red"}`}>
+              <div className={`relative mt-2 grid h-12 w-12 place-items-center text-white [transform:translateZ(28px)] ${s.accent === "blue" ? "bg-primary" : "bg-brand-red"}`}>
                 <Icon className="h-6 w-6" />
               </div>
               <h3 className="relative mt-6 font-display text-lg font-semibold [transform:translateZ(20px)]">{s.title}</h3>
@@ -146,7 +150,7 @@ function TestimonialsSection({ testimonials }: { testimonials: TestimonialRow[] 
   return (
     <section className="border-y border-border bg-muted/40 py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <span className="text-sm font-bold uppercase tracking-[0.2em] text-primary">What clients say</span>
+        <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary">What clients say</span>
         <blockquote className="mt-6 max-w-4xl font-display text-2xl font-medium leading-snug sm:text-3xl">
           "{t.quote}"
         </blockquote>
@@ -184,7 +188,7 @@ function TrustedBy() {
   return (
     <section className="border-b border-border bg-background py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p className="text-center text-sm font-bold uppercase tracking-[0.2em] text-muted-foreground">
+        <p className="text-center font-mono text-xs uppercase tracking-[0.15em] text-muted-foreground">
           Trusted by some of the biggest companies in Ghana
         </p>
         <ul className="mt-10 flex flex-wrap items-center justify-center gap-x-16 gap-y-10">
@@ -210,10 +214,10 @@ function TrustedBy() {
 function CTA() {
   return (
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-      <div className="overflow-hidden rounded-2xl border border-border bg-card p-10 shadow-card-soft sm:p-16">
+      <div className="overflow-hidden border border-border bg-card p-10 shadow-card-soft sm:p-16">
         <div className="grid items-center gap-8 lg:grid-cols-[1.4fr_1fr]">
           <div>
-            <span className="text-sm font-bold uppercase tracking-[0.2em] text-primary">
+            <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary">
               What's holding your business back?
             </span>
             <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">
