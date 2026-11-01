@@ -52,12 +52,12 @@ function Hero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-28">
         <div>
           <span className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-primary">
-            <span className="h-2 w-2 bg-primary" aria-hidden /> Welcome / Techos Ghana
+            <span className="h-2 w-2 bg-primary" aria-hidden />
           </span>
           <h1 className="mt-6 font-display text-5xl font-extrabold leading-[0.95] tracking-tighter sm:text-6xl lg:text-7xl">
             Uplifting Ghana's Digital Future with AI and Software Services.
           </h1>
-          <p className="mt-8 font-mono text-xs uppercase tracking-[0.15em] text-primary">Software / Web / Mobile / AI</p>
+          <p className="mt-8 font-mono text-xs uppercase tracking-[0.15em] text-primary"></p>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">
             Techos Ghana designs and build software, websites, and mobile apps that help businesses move faster, more efficient and reach more customers.
           </p>
@@ -101,7 +101,7 @@ function SolutionsSection({ services }: { services: ServiceRow[] }) {
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-end justify-between gap-6">
         <div className="max-w-2xl">
-          <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary">Our solutions</span>
+          <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary"></span>
           <h2 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">
             When you look at challenges differently, better solutions follow
           </h2>
@@ -150,7 +150,7 @@ function TestimonialsSection({ testimonials }: { testimonials: TestimonialRow[] 
   return (
     <section className="border-y border-border bg-muted/40 py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary">What clients say</span>
+        <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary"></span>
         <blockquote className="mt-6 max-w-4xl font-display text-2xl font-medium leading-snug sm:text-3xl">
           "{t.quote}"
         </blockquote>
@@ -218,7 +218,7 @@ function CTA() {
         <div className="grid items-center gap-8 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <span className="font-mono text-xs uppercase tracking-[0.15em] text-primary">
-              What's holding your business back?
+              
             </span>
             <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl">
               Have a project? <span className="text-primary">Let's talk.</span>
